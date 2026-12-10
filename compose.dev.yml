@@ -1,0 +1,88 @@
+# Entorno de desarrollo reproducible — quien-es-mi-amigo-invisible
+#
+# Uso (el fichero NO se autodetecta, siempre -f):
+#   docker compose -f compose.dev.yml up -d db    # solo la base de datos
+#   docker compose -f compose.dev.yml up -d       # db + app
+#   docker compose -f compose.dev.yml logs -f app
+#   docker compose -f compose.dev.yml down        # (db_data se conserva)
+#
+# Puertos:
+#   Phoenix   0.0.0.0:4080 -> 4000 (accesible desde la LAN)
+#   Postgres  127.0.0.1:5545 -> 5432 (contenedor)
+#
+# Volúmenes nombrados:
+#   db_data   datos de PostgreSQL
+#   deps      dependencias Hex del contenedor (no pisa las del host)
+#   app_build artefactos _build del contenedor (no pisa los del host)
+#   mix_cache / hex_cache  cachés de Mix y Hex para arranques reproducibles
+#
+# El código va por bind mount (`.:/app`) para hot reload de LiveView.
+
+name: quien-es-mi-amigo-invisible
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      # Solo desarrollo. No usar estas credenciales fuera de este compose.
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: quien_es_mi_amigo_invisible_dev
+    ports:
+      - "127.0.0.1:5545:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d quien_es_mi_amigo_invisible_dev"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 5s
+    restart: unless-stopped
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    image: quien-es-mi-amigo-invisible-dev
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      MIX_ENV: dev
+      DB_HOST: db
+      DB_PORT: "5432"
+      # Para abrir el preview (y los enlaces de los emails) desde otro PC de
+      # la LAN: PHX_HOST=<ip-de-esta-maquina> docker compose ... up -d app
+      PHX_HOST: ${PHX_HOST:-localhost}
+      # 0.0.0.0 dentro del contenedor. El publish HTTP está en 0.0.0.0
+      # solo para preview LAN; Postgres sigue en loopback.
+      PHX_IP: 0.0.0.0
+      PORT: "4000"
+    env_file:
+      # Opcional: cp .env.example .env y rellena secretos (Google, SES...).
+      - path: .env
+        required: false
+    ports:
+      - "0.0.0.0:4080:4000"
+    volumes:
+      - .:/app
+      - deps:/app/deps
+      - app_build:/app/_build
+      - mix_cache:/mix
+      - hex_cache:/hex
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:4000/ >/dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      # El primer arranque compila todo (deps + assets); margen amplio.
+      start_period: 600s
+    restart: unless-stopped
+
+volumes:
+  db_data:
+  deps:
+  app_build:
+  mix_cache:
+  hex_cache:

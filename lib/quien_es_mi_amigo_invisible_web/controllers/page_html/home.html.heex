@@ -1,0 +1,471 @@
+<% names = QuienEsMiAmigoInvisibleWeb.PageHTML.landing_names(assigns[:locale]) %>
+<% [a, b, c, d, e, f | _] = names %>
+<Layouts.app flash={@flash} current_scope={@current_scope}>
+  <%!-- Con sesión: contador de chats y toast de mensaje nuevo en vivo. --%>
+  {if @current_scope,
+    do: live_render(@conn, QuienEsMiAmigoInvisibleWeb.InboxBeaconLive, id: "inbox-beacon")}
+  <div id="landing" class="landing">
+    <section class="landing__hero">
+      <div class="landing__hero-inner hero-layout">
+        <div class="hero-layout__copy">
+          <h1 class="landing__title">
+            <span class="landing__title-small">{gettext("Monta el")}</span>
+            <span class="sr-only">{gettext("sorteo del amigo invisible")}</span>
+            <span class="bleed" aria-hidden="true"><span
+              :for={
+                {letter, i} <-
+                  Enum.with_index(
+                    QuienEsMiAmigoInvisibleWeb.PageHTML.landing_letters(assigns[:locale])
+                  )
+              }
+              class="bleed__l"
+              style={"--i: #{i}"}
+            >{letter}</span></span>
+          </h1>
+          <div class="landing__hero-foot">
+            <p class="landing__lede">
+              {gettext(
+                "Amigo invisible online y gratis. Crea el grupo, invita por email o con un enlace y sortea. Luego habláis en secreto para acertar el regalo."
+              )}
+            </p>
+            <div class="cluster">
+              <%= if @current_scope do %>
+                <.link href="/dashboard" class="btn btn-primary" id="landing-cta-dashboard">
+                  {gettext("Ir a mis grupos")}
+                </.link>
+              <% else %>
+                <.link
+                  href={~p"/users/register"}
+                  class="btn btn-primary"
+                  id="landing-cta-register"
+                >
+                  {gettext("Crear un grupo")}
+                </.link>
+                <.link href={~p"/users/log-in"} class="landing__alt" id="landing-cta-login">
+                  {gettext("Ya tengo cuenta")}
+                </.link>
+              <% end %>
+            </div>
+            <p class="landing__quick">
+              {gettext("¿Sin cuentas ni emails?")}
+              <.link href={quick_draw_path(assigns[:locale])} id="landing-cta-quick">
+                {gettext("Haz un sorteo rápido")}
+                <.icon name="hero-arrow-right" class="size-4" />
+              </.link>
+            </p>
+          </div>
+        </div>
+
+        <%!-- Rasca y sortea: el boleto se rasca de verdad (canvas en app.js),
+             pero el nombre nunca aparece. Sin JS se ve el boleto sin rascar. --%>
+        <figure
+          id="scratch-ticket"
+          class="scratch"
+          data-scratch
+          data-label-pattern={gettext("Rasca")}
+          data-label-here={gettext("Rasca aquí")}
+          data-label-reveal={gettext("Destapar sin rascar")}
+          data-label-again={gettext("Otro boleto")}
+          role="group"
+          aria-label={
+            gettext(
+              "Boleto de ejemplo para rascar. Aunque lo rasques, el nombre sigue en secreto."
+            )
+          }
+        >
+          <div class="scratch__paper">
+            <div class="scratch__head" aria-hidden="true">
+              <p class="scratch__brand">{gettext("Rasca")}<br />{gettext("y sortea")}</p>
+              <p class="scratch__serial">
+                {gettext("Nº")} <span data-scratch-no>0024</span>
+              </p>
+            </div>
+
+            <div class="scratch__field" aria-hidden="true">
+              <div class="scratch__prize">
+                <p class="scratch__lead">{gettext("¡Te ha tocado regalar a…")}</p>
+                <p class="scratch__name">
+                  <span data-scratch-name data-names={Enum.join(names, ",")}>
+                    ••••
+                  </span>
+                </p>
+                <p class="scratch__fine">{gettext("El nombre solo lo ve quien juega.")}</p>
+              </div>
+              <span class="scratch__stamp">{gettext("Secreto")}<br />{gettext("guardado")}</span>
+              <div class="scratch__coat"><span>{gettext("Rasca aquí")}</span></div>
+              <canvas class="scratch__canvas"></canvas>
+            </div>
+
+            <div class="scratch__stub">
+              <span aria-hidden="true">{gettext("Premio: la sorpresa, entera")}</span>
+              <button type="button" class="scratch__action" data-scratch-action>
+                {gettext("Destapar sin rascar")}
+              </button>
+            </div>
+          </div>
+          <canvas class="scratch__fx" aria-hidden="true"></canvas>
+          <span class="scratch__coin" aria-hidden="true"></span>
+        </figure>
+
+        <ul class="names" aria-hidden="true">
+          <li>{a}</li>
+          <li>{b}</li>
+          <li class="hidden-name" data-shuffle={Enum.join(names, ",")}>••••</li>
+          <li>{c}</li>
+          <li>{d}</li>
+          <li>{e}</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="landing__section rules" aria-labelledby="landing-rules-title">
+      <div class="split">
+        <div class="rules__copy">
+          <h2 id="landing-rules-title" class="landing__section-title">
+            {gettext("Tú pones las reglas.")}
+          </h2>
+          <p class="landing__copy">
+            {gettext(
+              "¿Una pareja que no debería tocarse entre sí? Bloquéala. El sorteo cumple cada bloqueo, nadie se toca a sí mismo y, si alguien se baja después, la cadena se repara sin repetir el sorteo."
+            )}
+          </p>
+
+          <div class="rules__panel" data-ring-controls hidden>
+            <label class="rules__rule">
+              <input
+                type="checkbox"
+                class="switch"
+                data-rule="couple"
+                data-blocks={"#{a}>#{b},#{b}>#{a}"}
+                checked
+              />
+              <span>
+                <strong>{gettext("%{a} y %{b} son pareja", a: a, b: b)}</strong>
+                <span>{gettext("Ninguno de los dos regala al otro")}</span>
+              </span>
+            </label>
+            <label class="rules__rule">
+              <input type="checkbox" class="switch" data-rule="no-gift" data-blocks={"#{c}>#{e}"} />
+              <span>
+                <strong>{gettext("%{giver} no regala a %{receiver}", giver: c, receiver: e)}</strong>
+                <span>{gettext("Ya le tocó el año pasado")}</span>
+              </span>
+            </label>
+            <button type="button" class="btn btn-primary" data-ring-draw>
+              <.icon name="hero-arrow-path" class="size-4" /> {gettext("Sortear de prueba")}
+            </button>
+          </div>
+        </div>
+
+        <figure
+          class="draw-ring"
+          data-ring
+          data-label-done={gettext("Todos regalan, todos reciben")}
+          data-label-rules={
+            gettext("Bloqueos cumplidos: %{done} de %{total}", done: "{n}", total: "{n}")
+          }
+          data-label-no-rules={gettext("Sin bloqueos: cualquier combinación vale")}
+        >
+          <div class="draw-ring__stage">
+            <svg class="draw-ring__arrows" viewBox="0 0 400 400" aria-hidden="true">
+              <defs>
+                <marker
+                  id="ring-head"
+                  viewBox="0 0 10 10"
+                  refX="7"
+                  refY="5"
+                  markerWidth="5"
+                  markerHeight="5"
+                  orient="auto-start-reverse"
+                >
+                  <path d="M1 1 L9 5 L1 9 Z" />
+                </marker>
+              </defs>
+              <circle class="draw-ring__track" cx="200" cy="200" r="150" />
+              <path
+                class="draw-ring__arc"
+                style="--i: 0"
+                d="M248.8 58.2 A150 150 0 0 1 298.4 86.8"
+              />
+              <path
+                class="draw-ring__arc"
+                style="--i: 1"
+                d="M347.2 171.4 A150 150 0 0 1 347.2 228.6"
+              />
+              <path
+                class="draw-ring__arc"
+                style="--i: 2"
+                d="M298.4 313.2 A150 150 0 0 1 248.8 341.8"
+              />
+              <path
+                class="draw-ring__arc"
+                style="--i: 3"
+                d="M151.2 341.8 A150 150 0 0 1 101.6 313.2"
+              />
+              <path
+                class="draw-ring__arc"
+                style="--i: 4"
+                d="M52.8 228.6 A150 150 0 0 1 52.8 171.4"
+              />
+              <path
+                class="draw-ring__arc"
+                style="--i: 5"
+                d="M101.6 86.8 A150 150 0 0 1 151.2 58.2"
+              />
+            </svg>
+            <span
+              :for={
+                {name, {x, y}} <-
+                  Enum.zip([a, c, b, d, e, f], [
+                    {50, 12.5},
+                    {82.48, 31.25},
+                    {82.48, 68.75},
+                    {50, 87.5},
+                    {17.52, 68.75},
+                    {17.52, 31.25}
+                  ])
+              }
+              class={["draw-ring__node", name in [a, b] && "is-ruled"]}
+              data-person={name}
+              style={"left: #{x}%; top: #{y}%"}
+              aria-hidden="true"
+            >
+              {name}
+            </span>
+            <div class="draw-ring__center" aria-live="polite">
+              <strong data-ring-status>{gettext("Todos regalan, todos reciben")}</strong>
+              <span class="draw-ring__check">
+                <.icon name="hero-check-circle-solid" class="size-4" />
+                <span data-ring-rules>{gettext("Bloqueos cumplidos: %{done} de %{total}",
+                  done: 2,
+                  total: 2
+                )}</span>
+              </span>
+            </div>
+          </div>
+          <figcaption class="draw-ring__note">
+            {gettext(
+              "Este círculo es de ejemplo: en la app nadie lo ve entero, cada uno solo sabe a quién regala."
+            )}
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="landing__section" aria-labelledby="landing-how-title">
+      <h2 id="landing-how-title" class="landing__section-title">
+        {gettext("Cuatro pasos y listo.")}
+      </h2>
+      <ol class="stubs" data-reveal>
+        <li class="stub" style="--i: 0">
+          <b class="stub__no" aria-hidden="true">1</b>
+          <strong>{gettext("Creas el grupo")}</strong>
+          <p>{gettext("Eliges nombre y modalidad. La modalidad no se cambia después.")}</p>
+        </li>
+        <li class="stub" style="--i: 1">
+          <b class="stub__no" aria-hidden="true">2</b>
+          <strong>{gettext("Invitas por email o enlace")}</strong>
+          <p>
+            {gettext(
+              "Mándales un email o comparte el enlace del grupo por WhatsApp. Puedes bloquear combinaciones, como una pareja."
+            )}
+          </p>
+        </li>
+        <li class="stub" style="--i: 2">
+          <b class="stub__no" aria-hidden="true">3</b>
+          <strong>{gettext("Sorteas")}</strong>
+          <p>
+            {gettext(
+              "Cuando todos han aceptado —mínimo tres— el creador sortea. No se puede deshacer."
+            )}
+          </p>
+        </li>
+        <li class="stub" style="--i: 3">
+          <b class="stub__no" aria-hidden="true">4</b>
+          <strong>{gettext("Habláis en secreto")}</strong>
+          <p>
+            {gettext(
+              "Dos chats por persona: a quién regalas y quién te regala. Sin nombres de más."
+            )}
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <section
+      class="landing__section quick-pitch"
+      id="landing-quick"
+      aria-labelledby="landing-quick-title"
+    >
+      <div class="split">
+        <div class="quick-pitch__copy">
+          <p class="quick-pitch__kicker">{gettext("Sin cuentas · Sin emails · Sin chat")}</p>
+          <h2 id="landing-quick-title" class="landing__section-title">
+            {gettext("¿Con prisa? Sorteo rápido.")}
+          </h2>
+          <p class="landing__copy">
+            {gettext(
+              "Si no os apetece crear cuentas, escribe los nombres, se sortea al momento y compartes un enlace por WhatsApp. Cada uno entra, elige su nombre y descubre a quién regala."
+            )}
+          </p>
+          <ul class="quick-pitch__points">
+            <li>
+              <.icon name="hero-bolt" class="size-5" />
+              {gettext("Listo en un minuto: nadie se registra.")}
+            </li>
+            <li>
+              <.icon name="hero-lock-closed" class="size-5" />
+              {gettext("Se sortea en el servidor: ni quien organiza ve las parejas.")}
+            </li>
+            <li>
+              <.icon name="hero-finger-print" class="size-5" />
+              {gettext("Cada nombre se descubre una sola vez y el móvil lo recuerda.")}
+            </li>
+          </ul>
+          <.link
+            href={quick_draw_path(assigns[:locale])}
+            class="btn btn-primary btn-lg"
+            id="landing-quick-cta"
+          >
+            {gettext("Hacer un sorteo rápido")} <.icon name="hero-arrow-right" class="size-5" />
+          </.link>
+        </div>
+
+        <div class="quick-phone" aria-hidden="true">
+          <div class="quick-phone__screen">
+            <div class="ticket quick-phone__ticket">
+              <p class="quick-ticket__kicker">{gettext("Amigo invisible · Sorteo hecho")}</p>
+              <p class="ticket__title">{gettext("Cena de Navidad")}</p>
+              <p class="ticket__meta">
+                <span><.icon name="hero-user-group" class="size-4" /> 6</span>
+                <span><.icon name="hero-banknotes" class="size-4" /> {gettext("20 €")}</span>
+                <span><.icon name="hero-calendar-days" class="size-4" /> {gettext("24 dic")}</span>
+              </p>
+            </div>
+            <span class="quick-phone__cta">
+              <.icon name="hero-gift" class="size-4" /> {gettext("Ver mi amigo invisible")}
+            </span>
+            <ul class="quick-phone__names">
+              <li
+                :for={
+                  {name, seen?} <-
+                    Enum.zip([a, b, c, d, e, f], [true, true, false, true, false, false])
+                }
+                class={seen? && "is-claimed"}
+              >
+                <.icon :if={seen?} name="hero-check-circle-solid" class="size-3.5" />{name}
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing__modes" aria-labelledby="landing-modes-title">
+      <div class="landing__section">
+        <h2 id="landing-modes-title" class="landing__section-title">{gettext("Dos formas.")}</h2>
+      </div>
+      <div class="mode-pair">
+        <article id="mode-classic" class="mode-panel mode-panel--cyan">
+          <div class="mode-panel__body">
+            <span class="gift-tag" aria-hidden="true">{gettext("Para: Noa")}</span>
+            <h3>{gettext("Clásica")}</h3>
+            <p>
+              {gettext(
+                "Sabes el nombre de a quién regalas. El paquete lleva su nombre. No sabes quién te regala a ti."
+              )}
+            </p>
+          </div>
+        </article>
+        <article id="mode-blind" class="mode-panel mode-panel--classic">
+          <div class="mode-panel__body">
+            <span class="color-dots" aria-hidden="true">
+              <span></span><span></span><span></span><span>?</span>
+            </span>
+            <h3>{gettext("Ciega por colores")}</h3>
+            <p>
+              {gettext(
+                "Nadie sabe a quién regala. Conoces tu color y el color del paquete que debes dejar. El día D cada uno recoge el suyo."
+              )}
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing__section" aria-labelledby="landing-chat-title">
+      <div class="split split--chat">
+        <div>
+          <h2 id="landing-chat-title" class="landing__section-title">
+            {gettext("El chat no enseña nombres.")}
+          </h2>
+          <p class="landing__copy">
+            {gettext(
+              "Pides talla, colores, pistas. Quien te escribe no aparece. Quien recibe tu regalo no sabe que eres tú."
+            )}
+          </p>
+        </div>
+        <div class="letter-demo" aria-hidden="true">
+          <div class="letter-demo__head">
+            <span class="letter-demo__avatar">?</span>
+            <span>
+              <strong>{gettext("Tu amigo invisible")}</strong>
+              <span class="letter-demo__caption">{gettext("Ejemplo de conversación")}</span>
+            </span>
+          </div>
+          <p class="letter-line">{gettext("¿Te va el verde, o lo tienes muy visto?")}</p>
+          <p class="letter-line letter-line--mine">
+            {gettext("Verde sí. Nada de jerséis, porfa.")}
+          </p>
+          <p class="letter-line">{gettext("Hecho. ¿Alguna talla de zapatillas?")}</p>
+          <p class="letter-line letter-line--mine letter-line--typing">
+            <span></span><span></span><span></span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing__section" aria-labelledby="landing-faq-title">
+      <div class="split split--faq">
+        <h2 id="landing-faq-title" class="landing__section-title faq-title">
+          {gettext("Preguntas que os haréis.")}
+        </h2>
+        <div class="landing-faq" id="landing-faq">
+          <details :for={{question, answer} <- faq_items(assigns[:locale])}>
+            <summary>{question}</summary>
+            <p>{answer}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing__close" aria-labelledby="landing-close-title" data-reveal>
+      <%!-- El lazo: el bloque amarillo es el paquete que llega entero. --%>
+      <span class="ribbon ribbon--v" aria-hidden="true"></span>
+      <span class="ribbon ribbon--h" aria-hidden="true"></span>
+      <svg class="ribbon__bow" viewBox="0 0 120 80" aria-hidden="true">
+        <path d="M60 40 C 40 8, 6 10, 10 34 C 13 54, 42 50, 60 40 Z" />
+        <path d="M60 40 C 80 8, 114 10, 110 34 C 107 54, 78 50, 60 40 Z" />
+        <path d="M60 40 L 44 74 L 52 72 L 58 78 Z" />
+        <path d="M60 40 L 76 74 L 68 72 L 62 78 Z" />
+        <rect x="51" y="31" width="18" height="18" rx="3" />
+      </svg>
+      <div class="landing__section">
+        <h2 id="landing-close-title" class="landing__section-title">
+          {gettext("Este año, que llegue entero.")}
+        </h2>
+        <div class="cluster">
+          <%= if @current_scope do %>
+            <.link href="/dashboard" class="btn btn-primary btn-lg">
+              {gettext("Ir a mis grupos")} <.icon name="hero-arrow-right" class="size-5" />
+            </.link>
+          <% else %>
+            <.link href={~p"/users/register"} class="btn btn-primary btn-lg">
+              {gettext("Crear un grupo")} <.icon name="hero-arrow-right" class="size-5" />
+            </.link>
+          <% end %>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layouts.app>

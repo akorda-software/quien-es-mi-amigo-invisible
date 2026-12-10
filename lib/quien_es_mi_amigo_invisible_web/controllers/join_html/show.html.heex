@@ -1,0 +1,77 @@
+<Layouts.app flash={@flash} current_scope={@current_scope}>
+  <div id="join-page" class="join">
+    <%= cond do %>
+      <% is_nil(@invitation) -> %>
+        <GC.empty_state
+          id="join-invalid"
+          icon="hero-link-slash"
+          title={gettext("Este enlace no es válido")}
+        >
+          {gettext(
+            "Puede que quien organiza lo haya cambiado. Pídele el enlace nuevo o que te invite por email."
+          )}
+          <:actions>
+            <.link href={~p"/"} class="btn btn-primary" id="join-home">
+              {gettext("Ir al inicio")}
+            </.link>
+          </:actions>
+        </GC.empty_state>
+      <% not @invitation.open? -> %>
+        <GC.empty_state
+          id="join-closed"
+          icon="hero-lock-closed"
+          title={gettext("Este grupo ya no admite gente")}
+        >
+          {gettext(
+            "El sorteo de «%{group}» ya se hizo o el grupo se canceló. Si deberías estar, habla con quien organiza.",
+            group: @invitation.group_name
+          )}
+        </GC.empty_state>
+      <% true -> %>
+        <GC.invitation_ticket
+          id="join-ticket"
+          invitation={@invitation}
+          heading="h1"
+          data-role="join-invitation"
+        >
+          {gettext(
+            "te invita a su amigo invisible. Únete y espera al sorteo: nadie sabrá quién te toca hasta entonces."
+          )}
+          <:actions>
+            <%= if @current_scope do %>
+              <.form for={%{}} action={~p"/join/#{@token}"} id="join-form">
+                <button
+                  type="submit"
+                  id="join-submit"
+                  class="btn btn-primary btn-ink btn-lg button button--primary"
+                >
+                  <.icon name="hero-check" class="size-5" /> {gettext("Unirme al grupo")}
+                </button>
+              </.form>
+              <p class="join__as">
+                {gettext("Entrarás como %{name} (%{email}).",
+                  name: @current_scope.user.name,
+                  email: @current_scope.user.email
+                )}
+              </p>
+            <% else %>
+              <.link
+                href={~p"/users/register"}
+                id="join-register"
+                class="btn btn-primary btn-ink btn-lg button button--primary"
+              >
+                {gettext("Crear cuenta y unirme")}
+              </.link>
+              <.link
+                href={~p"/users/log-in"}
+                id="join-login"
+                class="btn btn-ghost button button--ghost"
+              >
+                {gettext("Ya tengo cuenta")}
+              </.link>
+            <% end %>
+          </:actions>
+        </GC.invitation_ticket>
+    <% end %>
+  </div>
+</Layouts.app>

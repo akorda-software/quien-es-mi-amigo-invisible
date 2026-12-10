@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang={assigns[:locale] || "es"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content={get_csrf_token()} />
+    <.live_title default={gettext("Quién es mi amigo invisible")} suffix="">
+      {assigns[:page_title]}
+    </.live_title>
+    <%!-- SEO y vista previa al compartir, escritas aquí y no en un componente
+         (ver QuienEsMiAmigoInvisibleWeb.Seo.meta/1: WhatsApp ignora las
+         etiquetas con phx-r). --%>
+    <% seo = QuienEsMiAmigoInvisibleWeb.Seo.meta(assigns) %>
+    <meta :if={seo.public?} name="description" content={seo.description} />
+    <meta :if={seo.keywords} name="keywords" content={seo.keywords} />
+    <meta name="robots" content={seo.robots} />
+    <link :if={seo.public?} rel="canonical" href={seo.url} />
+    <link :for={{lang, href} <- seo.alternates} rel="alternate" hreflang={lang} href={href} />
+    <link :if={seo.public?} rel="alternate" hreflang="x-default" href={seo.default_url} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={seo.name} />
+    <meta property="og:title" content={seo.title} />
+    <meta property="og:description" content={seo.description} />
+    <meta property="og:url" content={seo.url} />
+    <meta property="og:image" content={seo.image} />
+    <meta property="og:image:secure_url" content={seo.image} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content={seo.image_width} />
+    <meta property="og:image:height" content={seo.image_height} />
+    <meta property="og:image:alt" content={seo.image_alt} />
+    <meta property="og:locale" content={seo.og_locale} />
+    <meta property="og:locale:alternate" content={seo.og_alternate} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={seo.title} />
+    <meta name="twitter:description" content={seo.description} />
+    <meta name="twitter:image" content={seo.image} />
+    <meta name="twitter:image:alt" content={seo.image_alt} />
+    <meta name="application-name" content={seo.name} />
+    <meta name="apple-mobile-web-app-title" content={seo.name} />
+    <script :if={seo.json_ld} type="application/ld+json">
+      <%= Phoenix.HTML.raw(seo.json_ld) %>
+    </script>
+    <link rel="icon" type="image/svg+xml" href={~p"/images/logo.svg"} />
+    <meta name="theme-color" content="#131210" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href={~p"/images/apple-touch-icon.png"} />
+    <link phx-track-static rel="stylesheet" href={~p"/assets/css/app.css"} />
+    <script defer phx-track-static type="text/javascript" src={~p"/assets/js/app.js"}>
+    </script>
+  </head>
+  <body>
+    <header id="site-header" class="site-header">
+      <div class="site-header__inner">
+        <.logo locale={assigns[:locale] || "es"} />
+        <nav class="site-nav" aria-label={gettext("Principal")}>
+          <.language_switch
+            locale={assigns[:locale] || "es"}
+            current_path={assigns[:current_path]}
+            id="nav-language"
+            class="site-nav__link"
+          />
+          <%= if @current_scope do %>
+            <.link navigate={~p"/dashboard"} id="nav-groups" class="site-nav__link">{gettext(
+              "Mis grupos"
+            )}</.link>
+            <%!-- El contador se pinta con @inbox_unread (InboxNotifier) y app.js lo
+                 actualiza en vivo con el evento inbox:unread. --%>
+            <%!-- navigate: entre pantallas LiveView sin recargar la página
+                 (fuera de una, o entre sesiones distintas, recarga sola). --%>
+            <.link
+              navigate={~p"/chats"}
+              id="nav-chats"
+              class="site-nav__link site-nav__chats"
+              aria-label={gettext("Chats")}
+            >
+              <%!-- El contador va encima del icono (esquina superior derecha),
+                   sin ocupar espacio: no mueve nada al aparecer. --%>
+              <span class="site-nav__chats-glyph">
+                <.icon name="hero-chat-bubble-left-right" class="size-5" />
+                <span
+                  class="count-badge site-nav__badge"
+                  id="nav-chats-badge"
+                  data-inbox-badge
+                  hidden={(assigns[:inbox_unread] || 0) == 0}
+                >
+                  {badge_count(assigns[:inbox_unread])}
+                </span>
+              </span>
+              <span class="site-nav__chats-label">{gettext("Chats")}</span>
+            </.link>
+            <.link
+              navigate={~p"/groups/new"}
+              id="nav-new-group"
+              class="btn btn-primary btn-sm site-nav__cta"
+            >
+              <.icon name="hero-plus" class="size-4" /> {gettext("Crear grupo")}
+            </.link>
+            <details class="user-menu" id="user-menu">
+              <summary class="user-menu__toggle" aria-label={gettext("Menú de usuario")}>
+                <span class="user-menu__avatar" aria-hidden="true">
+                  {String.upcase(String.first(@current_scope.user.name) || "?")}
+                </span>
+                <.icon name="hero-chevron-down-mini" class="size-4 user-menu__chevron" />
+              </summary>
+              <div class="user-menu__panel">
+                <div class="user-menu__who">
+                  <strong>{@current_scope.user.name}</strong>
+                  <span>{@current_scope.user.email}</span>
+                </div>
+                <.link
+                  navigate={~p"/dashboard"}
+                  id="nav-groups-menu"
+                  class="user-menu__mobile-only"
+                >
+                  <.icon name="hero-rectangle-stack" class="size-4" /> {gettext("Mis grupos")}
+                </.link>
+                <.link
+                  navigate={~p"/groups/new"}
+                  id="nav-new-group-menu"
+                  class="user-menu__mobile-only"
+                >
+                  <.icon name="hero-plus" class="size-4" /> {gettext("Crear grupo")}
+                </.link>
+                <.link
+                  href={
+                    if(assigns[:locale] == "en", do: ~p"/quick-draw", else: ~p"/sorteo-rapido")
+                  }
+                  id="nav-quick-menu"
+                >
+                  <.icon name="hero-bolt" class="size-4" /> {gettext("Sorteo rápido")}
+                </.link>
+                <.language_switch
+                  locale={assigns[:locale] || "es"}
+                  current_path={assigns[:current_path]}
+                  id="nav-language-menu"
+                  class="user-menu__mobile-only"
+                  icon="hero-language"
+                />
+                <.link href={~p"/users/settings"} id="nav-account">
+                  <.icon name="hero-user-circle" class="size-4" /> {gettext("Mi cuenta")}
+                </.link>
+                <.link href={~p"/users/log-out"} method="delete" id="nav-logout">
+                  <.icon name="hero-arrow-right-start-on-rectangle" class="size-4" />
+                  {gettext("Cerrar sesión")}
+                </.link>
+              </div>
+            </details>
+          <% else %>
+            <.link
+              href={if(assigns[:locale] == "en", do: ~p"/quick-draw", else: ~p"/sorteo-rapido")}
+              id="nav-quick"
+              class="site-nav__link"
+            >{gettext("Sorteo rápido")}</.link>
+            <.link href={~p"/users/log-in"} id="nav-login" class="site-nav__link">{gettext(
+              "Entrar"
+            )}</.link>
+            <.link
+              href={~p"/users/register"}
+              id="nav-register"
+              class="btn btn-primary btn-sm site-nav__cta"
+            >
+              {gettext("Crear un grupo")}
+            </.link>
+            <%!-- En móvil, sin sesión, todo va en un menú de hamburguesa (mismo
+                 comportamiento que el menú de usuario: se cierra fuera, al
+                 elegir o con Escape). --%>
+            <details class="user-menu guest-menu" id="guest-menu">
+              <summary class="user-menu__toggle guest-menu__toggle" aria-label={gettext("Menú")}>
+                <.icon name="hero-bars-3" class="size-6 guest-menu__open" />
+                <.icon name="hero-x-mark" class="size-6 guest-menu__close" />
+              </summary>
+              <div class="user-menu__panel">
+                <.link href={~p"/users/log-in"} id="nav-login-menu">
+                  <.icon name="hero-arrow-right-end-on-rectangle" class="size-4" />
+                  {gettext("Entrar")}
+                </.link>
+                <.link href={~p"/users/register"} id="nav-register-menu">
+                  <.icon name="hero-plus" class="size-4" /> {gettext("Crear un grupo")}
+                </.link>
+                <.link
+                  href={
+                    if(assigns[:locale] == "en", do: ~p"/quick-draw", else: ~p"/sorteo-rapido")
+                  }
+                  id="nav-quick-guest-menu"
+                >
+                  <.icon name="hero-bolt" class="size-4" /> {gettext("Sorteo rápido")}
+                </.link>
+                <.language_switch
+                  locale={assigns[:locale] || "es"}
+                  current_path={assigns[:current_path]}
+                  id="nav-language-guest-menu"
+                  icon="hero-language"
+                />
+              </div>
+            </details>
+          <% end %>
+        </nav>
+      </div>
+    </header>
+    {@inner_content}
+    <footer id="site-footer" class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__legal">
+          © {Date.utc_today().year}<span class="site-footer__name">&nbsp;{gettext(
+            "Quién es mi amigo invisible"
+          )}</span>
+          · by
+          <a href="https://akorda.es" target="_blank" rel="noopener" id="footer-akorda">Akorda</a>
+        </p>
+        <nav class="site-footer__nav" aria-label={gettext("Legal")}>
+          <.link
+            href={if(assigns[:locale] == "en", do: "/privacy", else: "/privacidad")}
+            id="footer-privacy"
+          >
+            {gettext("Privacidad")}
+          </.link>
+          <.link
+            href={if(assigns[:locale] == "en", do: "/terms", else: "/terminos")}
+            id="footer-terms"
+          >
+            {gettext("Términos")}
+          </.link>
+          <a href="mailto:support@akorda.es" id="footer-contact">{gettext("Contacto")}</a>
+          <.language_switch
+            locale={assigns[:locale] || "es"}
+            current_path={assigns[:current_path]}
+            id="footer-language"
+          />
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

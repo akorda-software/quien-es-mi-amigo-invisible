@@ -1,0 +1,4418 @@
+## This file is a PO Template file.
+##
+## "msgid"s here are often extracted from source code.
+## Add new messages manually only if they're dynamic
+## messages that can't be statically extracted.
+##
+## Run "mix gettext.extract" to bring this file up to
+## date. Leave "msgstr"s empty as changing them here has no
+## effect: edit them in PO (.po) files instead.
+#
+msgid ""
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:27
+#, elixir-autogen, elixir-format
+msgid "(no se puede cambiar luego)"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:18
+#, elixir-autogen, elixir-format
+msgid ") para organizar sorteos de Amigo Invisible: crear grupos, invitar por email, sortear y hablar por chat anónimo con quien te toca y con quien te regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:20
+#, elixir-autogen, elixir-format
+msgid "). Para cualquier cuestión sobre tus datos escríbenos a"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:46
+#, elixir-autogen, elixir-format
+msgid ", pero no quién le regala a ella. El regalo lleva el nombre del destinatario."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:98
+#, elixir-autogen, elixir-format
+msgid ". Cómo tratamos tus datos lo explicamos en"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:148
+#, elixir-autogen, elixir-format
+msgid ". Si crees que no hemos atendido bien tu petición, puedes reclamar ante la Agencia Española de Protección de Datos ("
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:146
+#, elixir-autogen, elixir-format
+msgid ". Tu nombre visible y tu email también los puedes cambiar tú en"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:100
+#, elixir-autogen, elixir-format
+msgid "30"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:264
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:303
+#, elixir-autogen, elixir-format
+msgid "A quién"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:276
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:99
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:107
+#, elixir-autogen, elixir-format
+msgid "A quién regalas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:235
+#, elixir-autogen, elixir-format
+msgid "Abandonar grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:135
+#, elixir-autogen, elixir-format
+msgid "Abrir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:133
+#, elixir-autogen, elixir-format
+msgid "Abrir %{name}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:151
+#, elixir-autogen, elixir-format
+msgid "Abrir chat"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:49
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:181
+#, elixir-autogen, elixir-format
+msgid "Aceptar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:123
+#, elixir-autogen, elixir-format
+msgid "Aceptar invitación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:121
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:139
+#, elixir-autogen, elixir-format
+msgid "Activar wishlists privadas (cada uno apunta ideas; solo las ve quien le regala)"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:424
+#, elixir-autogen, elixir-format
+msgid "Ahora no se puede sortear (%{reason})."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts.ex:237
+#, elixir-autogen, elixir-format
+msgid "Algo ha fallado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:24
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:36
+#, elixir-autogen, elixir-format
+msgid "Algo ha fallado de nuestro lado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:54
+#, elixir-autogen, elixir-format
+msgid "Anónimo para la otra persona hasta el día del intercambio."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html/404.html.heex:8
+#, elixir-autogen, elixir-format
+msgid "Aquí no hay ningún regalo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:122
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:216
+#, elixir-autogen, elixir-format
+msgid "Archivado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:213
+#, elixir-autogen, elixir-format
+msgid "Archivar grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:40
+#, elixir-autogen, elixir-format
+msgid "Así te ven en tus grupos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:150
+#, elixir-autogen, elixir-format
+msgid "Así verán la invitación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:75
+#, elixir-autogen, elixir-format
+msgid "Azul 🌊"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:91
+#, elixir-autogen, elixir-format
+msgid "Aún no hay sorteo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:269
+#, elixir-autogen, elixir-format
+msgid "Bloquear"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:432
+#, elixir-autogen, elixir-format
+msgid "Bloqueo creado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:438
+#, elixir-autogen, elixir-format
+msgid "Bloqueo quitado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:240
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:124
+#, elixir-autogen, elixir-format
+msgid "Bloqueos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/core_components.ex:361
+#, elixir-autogen, elixir-format
+msgid "Boleto Nº 0024"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:71
+#, elixir-autogen, elixir-format
+msgid "Boleto de ejemplo para rascar. Aunque lo rasques, el nombre sigue en secreto."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:46
+#, elixir-autogen, elixir-format
+msgid "Cada persona sabe"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:102
+#, elixir-autogen, elixir-format
+msgid "Cambiando..."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:103
+#, elixir-autogen, elixir-format
+msgid "Cambiar email"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:87
+#, elixir-autogen, elixir-format
+msgid "Cambios"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:183
+#, elixir-autogen, elixir-format
+msgid "Cambios guardados."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:405
+#, elixir-autogen, elixir-format
+msgid "Cancelado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:190
+#, elixir-autogen, elixir-format
+msgid "Cancelar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:150
+#, elixir-autogen, elixir-format
+msgid "Cancelar grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:85
+#, elixir-autogen, elixir-format
+msgid "Cargar mensajes anteriores"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:110
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:129
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:431
+#, elixir-autogen, elixir-format
+msgid "Casa de la abuela"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/core_components.ex:77
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts.ex:85
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:538
+#, elixir-autogen, elixir-format
+msgid "Cerrar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:144
+#, elixir-autogen, elixir-format
+msgid "Cerrar sesión"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:67
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:397
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:385
+#, elixir-autogen, elixir-format
+msgid "Ciega por colores"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:44
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:396
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:372
+#, elixir-autogen, elixir-format
+msgid "Clásica"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:115
+#, elixir-autogen, elixir-format
+msgid "Con quién los compartimos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:39
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:142
+#, elixir-autogen, elixir-format
+msgid "Confirmar contraseña nueva"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:166
+#, elixir-autogen, elixir-format
+msgid "Confirmar que soy yo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/mail.ex:232
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:223
+#, elixir-autogen, elixir-format
+msgid "Contacto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:38
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:25
+#, elixir-autogen, elixir-format
+msgid "Continuar con Google"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:61
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:51
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:119
+#, elixir-autogen, elixir-format
+msgid "Contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/user_session_controller.ex:50
+#, elixir-autogen, elixir-format
+msgid "Contraseña actualizada correctamente."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:28
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:131
+#, elixir-autogen, elixir-format
+msgid "Contraseña nueva"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:86
+#, elixir-autogen, elixir-format
+msgid "Contraseña restablecida correctamente. Ya puedes iniciar sesión."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:75
+#, elixir-autogen, elixir-format
+msgid "Conversación cerrada por un abandono: queda como historial de solo lectura."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:124
+#, elixir-autogen, elixir-format
+msgid "Cookies"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:45
+#, elixir-autogen, elixir-format
+msgid "Coordina"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:189
+#, elixir-autogen, elixir-format
+msgid "Coordinación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:115
+#, elixir-autogen, elixir-format
+msgid "Coordinas tú"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:512
+#, elixir-autogen, elixir-format
+msgid "Corona transferida."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:68
+#, elixir-autogen, elixir-format
+msgid "Creando cuenta..."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:196
+#, elixir-autogen, elixir-format
+msgid "Creando..."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:69
+#, elixir-autogen, elixir-format
+msgid "Crear cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:96
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:122
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:24
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:98
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:22
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:198
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:211
+#, elixir-autogen, elixir-format
+msgid "Crear grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:162
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:178
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:42
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:464
+#, elixir-autogen, elixir-format
+msgid "Crear un grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:14
+#, elixir-autogen, elixir-format
+msgid "Crear una cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:262
+#, elixir-autogen, elixir-format
+msgid "Creas el grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:189
+#, elixir-autogen, elixir-format
+msgid "Cuando quien coordina el grupo sortee, aquí aparecerán tus chats anónimos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:102
+#, elixir-autogen, elixir-format
+msgid "Cuando sortees, cada persona verá"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:278
+#, elixir-autogen, elixir-format
+msgid "Cuando todos han aceptado —mínimo tres— el creador sortea. No se puede deshacer."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:24
+#, elixir-autogen, elixir-format
+msgid "Cuatro pasos y a invitar. La modalidad no se puede cambiar después."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:257
+#, elixir-autogen, elixir-format
+msgid "Cuatro pasos y listo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/user_confirmation_controller.ex:13
+#, elixir-autogen, elixir-format
+msgid "Cuenta confirmada correctamente. Ya puedes iniciar sesión."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:133
+#, elixir-autogen, elixir-format
+msgid "Cuánto tiempo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:28
+#, elixir-autogen, elixir-format
+msgid "Da datos reales y mantén tu contraseña a salvo: lo que pase con tu cuenta es cosa tuya."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:62
+#, elixir-autogen, elixir-format
+msgid "Dales la bienvenida"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:119
+#, elixir-autogen, elixir-format
+msgid "Dar invitación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:110
+#, elixir-autogen, elixir-format
+msgid "Darle permiso para invitar (sin expulsar ni sortear)"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:50
+#, elixir-autogen, elixir-format
+msgid "Datos técnicos:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/user_auth.ex:230
+#: lib/quien_es_mi_amigo_invisible_web/user_auth.ex:283
+#, elixir-autogen, elixir-format
+msgid "Debes iniciar sesión para acceder a esta página."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/user_auth.ex:248
+#, elixir-autogen, elixir-format
+msgid "Debes volver a autenticarte para acceder a esta página."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:326
+#, elixir-autogen, elixir-format
+msgid "Debes volver a autenticarte para cambiar el email o la contraseña."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:14
+#, elixir-autogen, elixir-format
+msgid "Debes volver a autenticarte para realizar acciones sensibles en tu cuenta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:127
+#, elixir-autogen, elixir-format
+msgid "Dejará de estar en el grupo y podrá ser invitado de nuevo más adelante."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:23
+#, elixir-autogen, elixir-format
+msgid "Demasiadas peticiones seguidas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:162
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:268
+#, elixir-autogen, elixir-format
+msgid "Destapar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:67
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:102
+#, elixir-autogen, elixir-format
+msgid "Destapar sin rascar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:287
+#, elixir-autogen, elixir-format
+msgid "Dos chats por persona: a quién regalas y quién te regala. Sin nombres de más."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:366
+#, elixir-autogen, elixir-format
+msgid "Dos formas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:95
+#, elixir-autogen, elixir-format
+msgid "Editar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:26
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:145
+#, elixir-autogen, elixir-format
+msgid "Editar grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:413
+#, elixir-autogen, elixir-format
+msgid "Ejemplo de conversación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/google_auth_controller.ex:27
+#, elixir-autogen, elixir-format
+msgid "El acceso con Google aún no está configurado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:400
+#, elixir-autogen, elixir-format
+msgid "El chat no enseña nombres."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:178
+#, elixir-autogen, elixir-format
+msgid "El día de la entrega, recoge el regalo etiquetado con tu color. No se lo digas a nadie: es tu identidad en este grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/user_confirmation_controller.ex:23
+#, elixir-autogen, elixir-format
+msgid "El enlace de confirmación es inválido o ha caducado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:71
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:93
+#, elixir-autogen, elixir-format
+msgid "El enlace de recuperación es inválido o ha caducado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/locale_controller.ex:97
+#, elixir-autogen, elixir-format
+msgid "El enlace para cambiar de idioma ha expirado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:188
+#, elixir-autogen, elixir-format
+msgid "El enlace para cambiar el email es inválido o ha caducado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:460
+#, elixir-autogen, elixir-format
+msgid "El grupo está archivado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:412
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:459
+#, elixir-autogen, elixir-format
+msgid "El grupo está cancelado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:479
+#, elixir-autogen, elixir-format
+msgid "El grupo llega al máximo de 50 miembros."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:138
+#, elixir-autogen, elixir-format
+msgid "El grupo se oculta del panel principal pero los chats quedarán visibles en modo lectura. No hay manera de deshacerlo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:44
+#, elixir-autogen, elixir-format
+msgid "El juego:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:92
+#, elixir-autogen, elixir-format
+msgid "El nombre solo lo ve quien juega."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:124
+#, elixir-autogen, elixir-format
+msgid "El regalo lleva su nombre. Pide pistas por el chat."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:16
+#, elixir-autogen, elixir-format
+msgid "El responsable del tratamiento es Akorda ("
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:77
+#, elixir-autogen, elixir-format
+msgid "El secreto, también con tus datos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:12
+#, elixir-autogen, elixir-format
+msgid "El servicio"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:60
+#, elixir-autogen, elixir-format
+msgid "El sorteo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:62
+#, elixir-autogen, elixir-format
+msgid "El sorteo es aleatorio, respeta los bloqueos que configure quien organiza y no se puede deshacer ni repetir. Si alguien abandona el grupo después, la cadena se repara sin volver a sortear. La modalidad elegida al crear el grupo no se puede cambiar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:99
+#, elixir-autogen, elixir-format
+msgid "El sorteo es irreversible: no se puede deshacer ni repetir. Se crearán los chats anónimos y cada persona verá solo lo suyo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:421
+#, elixir-autogen, elixir-format
+msgid "El sorteo solo se puede hacer en fase de preparación."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:35
+#, elixir-autogen, elixir-format
+msgid "El sorteo ya está hecho: tras él solo se puede cambiar la fecha y el lugar de entrega. El cambio se anunciará en todos los chats."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:411
+#, elixir-autogen, elixir-format
+msgid "El sorteo ya se hizo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:458
+#, elixir-autogen, elixir-format
+msgid "El sorteo ya se hizo: no se puede repetir."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:259
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:266
+#, elixir-autogen, elixir-format
+msgid "Elige"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:503
+#, elixir-autogen, elixir-format
+msgid "Elige a quién transferir la coordinación."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:54
+#, elixir-autogen, elixir-format
+msgid "Elige cómo se juega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:197
+#, elixir-autogen, elixir-format
+msgid "Elige un miembro"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:14
+#, elixir-autogen, elixir-format
+msgid "Elige una contraseña nueva para tu cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:263
+#, elixir-autogen, elixir-format
+msgid "Eliges nombre y modalidad. La modalidad no se cambia después."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/confirmation_instructions.ex:31
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/forgot_password.ex:24
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:52
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:43
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:86
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:91
+#, elixir-autogen, elixir-format
+msgid "Email"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:182
+#, elixir-autogen, elixir-format
+msgid "Email cambiado correctamente."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/user_session_controller.ex:32
+#, elixir-autogen, elixir-format
+msgid "Email o contraseña incorrectos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:158
+#, elixir-autogen, elixir-format
+msgid "Email y contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:331
+#, elixir-autogen, elixir-format
+msgid "Emails para invitar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:44
+#, elixir-autogen, elixir-format
+msgid "En los chats, respeto: nada de contenido ilegal, acoso, amenazas ni datos de otras personas sin su permiso."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:53
+#, elixir-autogen, elixir-format
+msgid "Entiendo que quedaremos 2 personas y nos regalaremos entre nosotros"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:75
+#, elixir-autogen, elixir-format
+msgid "Entrando..."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:154
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:175
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:76
+#, elixir-autogen, elixir-format
+msgid "Entrar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:208
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:216
+#, elixir-autogen, elixir-format
+msgid "Entrega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:328
+#, elixir-autogen, elixir-format
+msgid "Entrega:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:224
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/confirmation_instructions.ex:37
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/forgot_password.ex:30
+#, elixir-autogen, elixir-format
+msgid "Enviando..."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:151
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:154
+#, elixir-autogen, elixir-format
+msgid "Enviar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/confirmation_instructions.ex:38
+#, elixir-autogen, elixir-format
+msgid "Enviar enlace de confirmación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/forgot_password.ex:31
+#, elixir-autogen, elixir-format
+msgid "Enviar enlace de recuperación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:226
+#, elixir-autogen, elixir-format
+msgid "Enviar invitaciones"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:63
+#, elixir-autogen, elixir-format
+msgid "Enviarte emails del propio juego: invitaciones, aviso de sorteo, cambios de asignación y recordatorios de la entrega."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:68
+#, elixir-autogen, elixir-format
+msgid "Es el nombre que verán los demás en tus grupos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:286
+#, elixir-autogen, elixir-format
+msgid "Esa conversación no existe o no te pertenece."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:461
+#, elixir-autogen, elixir-format
+msgid "Esa invitación es para otra cuenta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:132
+#, elixir-autogen, elixir-format
+msgid "Esa persona pasará a coordinar el grupo (invitar, bloqueos, sorteo). Tú dejarás de tener esos poderes."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:501
+#, elixir-autogen, elixir-format
+msgid "Esa persona ya coordina el grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:506
+#, elixir-autogen, elixir-format
+msgid "Esa persona ya no está en el grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:482
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:323
+#, elixir-autogen, elixir-format
+msgid "Escribe al menos un email."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:496
+#, elixir-autogen, elixir-format
+msgid "Ese enlace no es válido."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:197
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:273
+#, elixir-autogen, elixir-format
+msgid "Ese grupo no existe o no te pertenece."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:449
+#, elixir-autogen, elixir-format
+msgid "Eso no existe o no te pertenece."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:174
+#, elixir-autogen, elixir-format
+msgid "Esperando %{count} respuestas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:171
+#, elixir-autogen, elixir-format
+msgid "Esperando 1 respuesta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:186
+#, elixir-autogen, elixir-format
+msgid "Esperando al sorteo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:491
+#, elixir-autogen, elixir-format
+msgid "Esta conversación está cerrada."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:455
+#, elixir-autogen, elixir-format
+msgid "Este año, que llegue entero."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:247
+#, elixir-autogen, elixir-format
+msgid "Este círculo es de ejemplo: en la app nadie lo ve entero, cada uno solo sabe a quién regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:159
+#, elixir-autogen, elixir-format
+msgid "Este grupo se ha cancelado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:642
+#, elixir-autogen, elixir-format
+msgid "Estos emails no parecen válidos: "
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:98
+#, elixir-autogen, elixir-format
+msgid "Estos términos se rigen por la ley española. Para cualquier duda:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:29
+#, elixir-autogen, elixir-format
+msgid "Estás usando el adaptador de email local."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:117
+#, elixir-autogen, elixir-format
+msgid "Etiqueta el regalo con este color. No sabes quién es: ese es el juego."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:95
+#, elixir-autogen, elixir-format
+msgid "Expulsar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:165
+#, elixir-autogen, elixir-format
+msgid "Falta 1 persona"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:166
+#, elixir-autogen, elixir-format
+msgid "Faltan %{count} personas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:44
+#, elixir-autogen, elixir-format
+msgid "Familia Navidad 2026"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:105
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:123
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:426
+#, elixir-autogen, elixir-format
+msgid "Fecha de entrega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:262
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:266
+#, elixir-autogen, elixir-format
+msgid "Fecha por decidir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:78
+#, elixir-autogen, elixir-format
+msgid "Garantías y responsabilidad"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:36
+#, elixir-autogen, elixir-format
+msgid "Grupo archivado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:472
+#, elixir-autogen, elixir-format
+msgid "Grupo archivado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:462
+#, elixir-autogen, elixir-format
+msgid "Grupo cancelado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:227
+#, elixir-autogen, elixir-format
+msgid "Grupo creado. Invita a tu gente para empezar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:67
+#, elixir-autogen, elixir-format
+msgid "Grupos activos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:135
+#, elixir-autogen, elixir-format
+msgid "Guardamos tus datos mientras tengas la cuenta. Si nos pides borrarla, eliminaremos tu cuenta y tus datos personales, salvo lo que la ley nos obligue a conservar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:132
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:179
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:368
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:71
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:147
+#, elixir-autogen, elixir-format
+msgid "Guardando..."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:134
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:72
+#, elixir-autogen, elixir-format
+msgid "Guardar cambios"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:148
+#, elixir-autogen, elixir-format
+msgid "Guardar contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:181
+#, elixir-autogen, elixir-format
+msgid "Guardar wishlist"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:285
+#, elixir-autogen, elixir-format
+msgid "Habláis en secreto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:80
+#, elixir-autogen, elixir-format
+msgid "Hacemos lo posible para que todo funcione bien y el secreto se mantenga, pero el servicio se ofrece tal cual, sin garantía de disponibilidad continua. No respondemos de los regalos, de los acuerdos entre participantes ni del contenido que publiquen otros usuarios, salvo en lo que la ley no permita excluir."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:415
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:476
+#, elixir-autogen, elixir-format
+msgid "Hacen falta al menos 3 miembros aceptados."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:305
+#, elixir-autogen, elixir-format
+msgid "Has rechazado la invitación."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:490
+#, elixir-autogen, elixir-format
+msgid "Has salido del grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:85
+#, elixir-autogen, elixir-format
+msgid "He olvidado mi contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:392
+#, elixir-autogen, elixir-format
+msgid "Hecho."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:420
+#, elixir-autogen, elixir-format
+msgid "Hecho. ¿Alguna talla de zapatillas?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:339
+#, elixir-autogen, elixir-format
+msgid "Hecho: %{count} invitación(es) en regla."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:129
+#, elixir-autogen, elixir-format
+msgid "Hemos enviado un email a %{email} para confirmar tu cuenta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:275
+#, elixir-autogen, elixir-format
+msgid "Hemos enviado un enlace de confirmación a la nueva dirección."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:80
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:97
+#, elixir-autogen, elixir-format
+msgid "Importe orientativo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/forgot_password.ex:15
+#, elixir-autogen, elixir-format
+msgid "Indica tu email y te enviaremos un enlace para restablecerla."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:18
+#, elixir-autogen, elixir-format
+msgid "Inicia sesión"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:11
+#, elixir-autogen, elixir-format
+msgid "Iniciar sesión"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:158
+#, elixir-autogen, elixir-format
+msgid "Intro para enviar · Mayús + Intro para otra línea"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:42
+#, elixir-autogen, elixir-format
+msgid "Invita solo a personas que esperan tu invitación. Nada de spam."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:200
+#, elixir-autogen, elixir-format
+msgid "Invitación rechazada."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:200
+#, elixir-autogen, elixir-format
+msgid "Invitar por email"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html/404.html.heex:16
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:34
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:460
+#, elixir-autogen, elixir-format
+msgid "Ir a mis grupos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:40
+#, elixir-autogen, elixir-format
+msgid "Juega limpio"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html/404.html.heex:10
+#, elixir-autogen, elixir-format
+msgid "La página que buscas no existe o ya no está disponible. Si alguien te ha invitado a un grupo, revisa tus invitaciones."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:489
+#, elixir-autogen, elixir-format
+msgid "La wishlist ya está cerrada (pasó la fecha de entrega)."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:105
+#, elixir-autogen, elixir-format
+msgid "Las invitaciones pendientes caducarán y el grupo desaparecerá. Es para siempre: “%{name}” no se podrá recuperar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:161
+#, elixir-autogen, elixir-format
+msgid "Las invitaciones pendientes han caducado y no se puede sortear. Ya no hay nada que hacer aquí."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:40
+#, elixir-autogen, elixir-format
+msgid "Las invitaciones:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:7
+#, elixir-autogen, elixir-format
+msgid "Las reglas del juego, en corto. Al crear una cuenta aceptas estos términos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:486
+#, elixir-autogen, elixir-format
+msgid "Las wishlists no están activadas en este grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:210
+#, elixir-autogen, elixir-format
+msgid "Legal"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:96
+#, elixir-autogen, elixir-format
+msgid "Ley y contacto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:7
+#, elixir-autogen, elixir-format
+msgid "Lo justo para jugar al Amigo Invisible y nada más. Aquí te contamos qué datos guardamos, para qué y cómo pedirnos que los borremos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:71
+#, elixir-autogen, elixir-format
+msgid "Lo que escribes (mensajes, wishlists, nombres de grupo) es tuyo. Nos das permiso para guardarlo y mostrarlo a quien corresponda dentro del juego, y solo para eso."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:79
+#, elixir-autogen, elixir-format
+msgid "Lo que no actives ni se mostrará. Podrás cambiarlo mientras no se sortee."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:67
+#, elixir-autogen, elixir-format
+msgid "Lo verán los invitados en el lobby"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:177
+#, elixir-autogen, elixir-format
+msgid "Los bloqueos no cuadran"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:38
+#, elixir-autogen, elixir-format
+msgid "Los chats siguen visibles en modo lectura, como recuerdo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:126
+#, elixir-autogen, elixir-format
+msgid "Los emails pendientes se muestran enmascarados para proteger su privacidad."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:574
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:109
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:128
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:430
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:230
+#, elixir-autogen, elixir-format
+msgid "Lugar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:67
+#, elixir-autogen, elixir-format
+msgid "Mantener el servicio seguro y evitar abusos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:73
+#, elixir-autogen, elixir-format
+msgid "Mantener la sesión abierta en este dispositivo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:93
+#, elixir-autogen, elixir-format
+msgid "Marcar abandono"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:77
+#, elixir-autogen, elixir-format
+msgid "Mejor no"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:141
+#, elixir-autogen, elixir-format
+msgid "Mensaje"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:59
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:66
+#, elixir-autogen, elixir-format
+msgid "Mensaje de bienvenida (opcional)"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:99
+#, elixir-autogen, elixir-format
+msgid "Menú de usuario"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:140
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:148
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:26
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:202
+#, elixir-autogen, elixir-format
+msgid "Mi cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:309
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:247
+#, elixir-autogen, elixir-format
+msgid "Miembro"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:63
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:115
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:18
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:150
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:19
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:78
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:23
+#, elixir-autogen, elixir-format
+msgid "Mis grupos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:26
+#, elixir-autogen, elixir-format
+msgid "Modalidad del juego"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:87
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:105
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:421
+#, elixir-autogen, elixir-format
+msgid "Moneda"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:12
+#, elixir-autogen, elixir-format
+msgid "Monta el"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:11
+#, elixir-autogen, elixir-format
+msgid "Monta el sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:57
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:34
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:137
+#, elixir-autogen, elixir-format
+msgid "Mínimo 8 caracteres, con al menos una letra y un número."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:69
+#, elixir-autogen, elixir-format
+msgid "Nadie sabe a quién regala. Cada persona recibe un"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:387
+#, elixir-autogen, elixir-format
+msgid "Nadie sabe a quién regala. Conoces tu color y el color del paquete que debes dejar. El día D cada uno recoge el suyo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:79
+#, elixir-autogen, elixir-format
+msgid "Nadie ve el sorteo completo. Cada persona solo ve lo suyo: a quién regala (o su color) y sus propios chats. Los demás participantes solo ven tu nombre visible, nunca tu email. Tu wishlist solo la ve quien te regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:60
+#, elixir-autogen, elixir-format
+msgid "Nadie ve nombres de destino. Ves tu color y el color del paquete que tienes que dejar. El chat sigue siendo anónimo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:144
+#, elixir-autogen, elixir-format
+msgid "Ninguno de los dos regala al otro"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:21
+#, elixir-autogen, elixir-format
+msgid "No aceptable"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:18
+#, elixir-autogen, elixir-format
+msgid "No autenticado o sesión caducada"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts.ex:222
+#, elixir-autogen, elixir-format
+msgid "No hay conexión"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:49
+#, elixir-autogen, elixir-format
+msgid "No intentes averiguar asignaciones ajenas ni saltarte la seguridad del servicio."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:483
+#, elixir-autogen, elixir-format
+msgid "No perteneces a ese grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:481
+#, elixir-autogen, elixir-format
+msgid "No puedes bloquear a una persona consigo misma."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:480
+#, elixir-autogen, elixir-format
+msgid "No puedes invitarte a tu propio grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:507
+#, elixir-autogen, elixir-format
+msgid "No quedarían suficientes participantes."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:138
+#, elixir-autogen, elixir-format
+msgid "No sabrás quién es hasta el día del intercambio. Suéltale pistas por el chat."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:134
+#, elixir-autogen, elixir-format
+msgid "No sabrás quién es: pide pistas por el chat y usa tu color para recoger tu regalo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:52
+#, elixir-autogen, elixir-format
+msgid "No sabrás quién te escribe: pide y suelta pistas aquí."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:510
+#, elixir-autogen, elixir-format
+msgid "No se ha podido hacer (%{reason})."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:649
+#, elixir-autogen, elixir-format
+msgid "No se han podido enviar las invitaciones."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/google_auth_controller.ex:51
+#: lib/quien_es_mi_amigo_invisible_web/controllers/google_auth_controller.ex:62
+#, elixir-autogen, elixir-format
+msgid "No se pudo completar el acceso con Google. Inténtalo de nuevo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:108
+#, elixir-autogen, elixir-format
+msgid "No se puede repetir."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:469
+#, elixir-autogen, elixir-format
+msgid "No se puede: esa salida dejaría a dos personas regalándose mutuamente y no hay reparación posible sin repetir el sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:19
+#, elixir-autogen, elixir-format
+msgid "No tienes acceso a esto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:70
+#, elixir-autogen, elixir-format
+msgid "No vendemos tus datos, no hacemos publicidad y no los usamos para perfilarte. La base legal es la ejecución del servicio que nos pides al crear tu cuenta y, para la seguridad, nuestro interés legítimo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:56
+#, elixir-autogen, elixir-format
+msgid "No. Si alguien se baja después, se repara la cadena: quien le regalaba pasa a regalar a quien le tocaba a esa persona."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:51
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:43
+#, elixir-autogen, elixir-format
+msgid "Nombre del grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:34
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:62
+#, elixir-autogen, elixir-format
+msgid "Nombre visible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/forgot_password.ex:10
+#, elixir-autogen, elixir-format
+msgid "Nos pasa a todos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:97
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:10
+#, elixir-autogen, elixir-format
+msgid "Nueva y secreta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:80
+#, elixir-autogen, elixir-format
+msgid "Nº"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:78
+#, elixir-autogen, elixir-format
+msgid "Ocultar archivados"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:65
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:77
+#, elixir-autogen, elixir-format
+msgid "Opcionales"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:57
+#, elixir-autogen, elixir-format
+msgid "Para qué los usamos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:31
+#, elixir-autogen, elixir-format
+msgid "Para ver los correos enviados, visita"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:43
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:371
+#, elixir-autogen, elixir-format
+msgid "Para: Noa"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:22
+#, elixir-autogen, elixir-format
+msgid "Participantes"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:96
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:114
+#, elixir-autogen, elixir-format
+msgid "Pedir fecha y lugar de entrega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:71
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:88
+#, elixir-autogen, elixir-format
+msgid "Pedir presupuesto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:61
+#, elixir-autogen, elixir-format
+msgid "Pendiente de responder"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:57
+#, elixir-autogen, elixir-format
+msgid "Perfil"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:238
+#, elixir-autogen, elixir-format
+msgid "Perfil actualizado correctamente."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:403
+#, elixir-autogen, elixir-format
+msgid "Pides talla, colores, pistas. Quien te escribe no aparece. Quien recibe tu regalo no sabe que eres tú."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:89
+#, elixir-autogen, elixir-format
+msgid "Podemos actualizar estos términos. Si el cambio es importante, te avisaremos. La fecha de arriba indica la última versión."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:39
+#, elixir-autogen, elixir-format
+msgid "Ponle nombre"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:160
+#, elixir-autogen, elixir-format
+msgid "Por seguridad, para cambiar el email o la contraseña tienes que confirmar que eres tú (entrar de nuevo)."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:431
+#, elixir-autogen, elixir-format
+msgid "Preguntas que os haréis."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:100
+#, elixir-autogen, elixir-format
+msgid "Premio: la sorpresa, entera"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:403
+#, elixir-autogen, elixir-format
+msgid "Preparando"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:60
+#, elixir-autogen, elixir-format
+msgid "Prestarte el servicio: crear grupos, sortear y que funcionen los chats."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:204
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:412
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:206
+#, elixir-autogen, elixir-format
+msgid "Presupuesto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:324
+#, elixir-autogen, elixir-format
+msgid "Presupuesto:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:55
+#, elixir-autogen, elixir-format
+msgid "Principal"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/mail.ex:232
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:215
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:4
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:100
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:61
+#, elixir-autogen, elixir-format
+msgid "Privacidad"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:121
+#, elixir-autogen, elixir-format
+msgid "Prueba a quitar algún bloqueo: los marcados abajo podrían desbloquear el sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:51
+#, elixir-autogen, elixir-format
+msgid "Puede invitar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:34
+#, elixir-autogen, elixir-format
+msgid "Puedes dejar de usar el servicio cuando quieras y pedirnos borrar tu cuenta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:144
+#, elixir-autogen, elixir-format
+msgid "Puedes pedirnos acceder a tus datos, corregirlos, borrarlos, llevártelos, limitar su uso u oponerte a él escribiendo a"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:25
+#, elixir-autogen, elixir-format
+msgid "Puerta de enlace incorrecta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:20
+#, elixir-autogen, elixir-format
+msgid "Página no encontrada"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:504
+#, elixir-autogen, elixir-format
+msgid "Quien creó el grupo no puede expulsarse a sí mismo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:465
+#, elixir-autogen, elixir-format
+msgid "Quien creó el grupo no puede salir: transfiere el rol o cancela el grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:257
+#, elixir-autogen, elixir-format
+msgid "Quien no regala"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:329
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:80
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:227
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:331
+#, elixir-autogen, elixir-format
+msgid "Quitar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:289
+#, elixir-autogen, elixir-format
+msgid "Quitar bloqueo de %{name}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:118
+#, elixir-autogen, elixir-format
+msgid "Quitar invitación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:109
+#, elixir-autogen, elixir-format
+msgid "Quitarle el permiso para invitar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/mail.ex:98
+#: lib/quien_es_mi_amigo_invisible/mail.ex:232
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:7
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:204
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_controller.ex:39
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:43
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:49
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:56
+#, elixir-autogen, elixir-format
+msgid "Quién es mi amigo invisible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:14
+#, elixir-autogen, elixir-format
+msgid "Quién es mi amigo invisible es un servicio de Akorda ("
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts.ex:153
+#, elixir-autogen, elixir-format
+msgid "Quién es mi amigo invisible, inicio"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:14
+#, elixir-autogen, elixir-format
+msgid "Quién es responsable"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:277
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:99
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:109
+#, elixir-autogen, elixir-format
+msgid "Quién te regala"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:25
+#, elixir-autogen, elixir-format
+msgid "Qué datos guardamos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:65
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:78
+#, elixir-autogen, elixir-format
+msgid "Rasca"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:66
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:95
+#, elixir-autogen, elixir-format
+msgid "Rasca aquí"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:57
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:183
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:126
+#, elixir-autogen, elixir-format
+msgid "Rechazar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:61
+#, elixir-autogen, elixir-format
+msgid "Recoge con tu color"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts.ex:230
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts.ex:245
+#, elixir-autogen, elixir-format
+msgid "Reconectando"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/forgot_password.ex:13
+#, elixir-autogen, elixir-format
+msgid "Recuperar contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/confirmation_instructions.ex:13
+#, elixir-autogen, elixir-format
+msgid "Reenviar confirmación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:218
+#, elixir-autogen, elixir-format
+msgid "Reenviar el email a quien ya esté pendiente"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:266
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:268
+#, elixir-autogen, elixir-format
+msgid "Regalas a"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:20
+#, elixir-autogen, elixir-format
+msgid "Regístrate"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:62
+#, elixir-autogen, elixir-format
+msgid "Repite la contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:13
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:46
+#, elixir-autogen, elixir-format
+msgid "Restablecer contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:45
+#, elixir-autogen, elixir-format
+msgid "Restableciendo..."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:440
+#, elixir-autogen, elixir-format
+msgid "Revisa el formulario."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:441
+#, elixir-autogen, elixir-format
+msgid "Revisa el formulario: "
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:533
+#, elixir-autogen, elixir-format
+msgid "Revisa la wishlist: es demasiado larga."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:74
+#, elixir-autogen, elixir-format
+msgid "Rojo 🔥"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:374
+#, elixir-autogen, elixir-format
+msgid "Sabes el nombre de a quién regalas. El paquete lleva su nombre. No sabes quién te regala a ti."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:118
+#, elixir-autogen, elixir-format
+msgid "Saldrás del grupo y dejarás de verlo en tu panel. Quien coordina puede volver a invitarte más adelante."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:140
+#, elixir-autogen, elixir-format
+msgid "Salir del grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:125
+#, elixir-autogen, elixir-format
+msgid "Se remendará la cadena igual que con un abandono y perderá el acceso a los chats."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:94
+#, elixir-autogen, elixir-format
+msgid "Secreto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:26
+#, elixir-autogen, elixir-format
+msgid "Servicio no disponible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/user_session_controller.ex:56
+#, elixir-autogen, elixir-format
+msgid "Sesión cerrada correctamente."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/google_auth_controller.ex:43
+#, elixir-autogen, elixir-format
+msgid "Sesión iniciada correctamente."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:55
+#, elixir-autogen, elixir-format
+msgid "Si alguien incumple estas reglas podemos suspender o cerrar su cuenta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:206
+#, elixir-autogen, elixir-format
+msgid "Si quieres salir del grupo, primero transfiere la coordinación a otra persona. Transferir no se puede deshacer."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:112
+#, elixir-autogen, elixir-format
+msgid "Si te vas ahora, quien te regalaba pasará a regalar a quien regalabas tú (reparación de cadena). Perderás el acceso a los chats de este grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:225
+#, elixir-autogen, elixir-format
+msgid "Si te vas después del sorteo, solo se remienda tu eslabón de la cadena: quien te regalaba pasará a regalar a quien regalabas tú."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/confirmation_instructions.ex:76
+#, elixir-autogen, elixir-format
+msgid "Si tu email está registrado y pendiente de confirmar, recibirás un enlace en unos momentos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/forgot_password.ex:69
+#, elixir-autogen, elixir-format
+msgid "Si tu email está registrado, recibirás un enlace para restablecer tu contraseña en unos momentos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:300
+#, elixir-autogen, elixir-format
+msgid "Sin bloqueos por ahora."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:102
+#, elixir-autogen, elixir-format
+msgid "Sin conversación activa ahora mismo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:17
+#, elixir-autogen, elixir-format
+msgid "Solicitud incorrecta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:22
+#, elixir-autogen, elixir-format
+msgid "Solicitud no procesable"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:117
+#, elixir-autogen, elixir-format
+msgid "Solo con los proveedores imprescindibles para que la app funcione: el alojamiento de los servidores, el servicio de envío de emails (Amazon SES) y, si eliges entrar con Google, Google para verificar tu identidad. Cada uno trata los datos según su propia política y solo para prestarnos ese servicio."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:456
+#, elixir-autogen, elixir-format
+msgid "Solo los miembros aceptados pueden recibir permiso para invitar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:453
+#, elixir-autogen, elixir-format
+msgid "Solo quien coordina o tiene su permiso puede invitar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:154
+#, elixir-autogen, elixir-format
+msgid "Solo quien creó el grupo puede editarlo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:450
+#, elixir-autogen, elixir-format
+msgid "Solo quien creó el grupo puede hacer eso."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:499
+#, elixir-autogen, elixir-format
+msgid "Solo se puede transferir a un miembro aceptado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:126
+#, elixir-autogen, elixir-format
+msgid "Solo usamos cookies técnicas: una para tu sesión y otra, si marcas “Mantener la sesión abierta”, para recordarte en ese dispositivo. No usamos cookies de analítica ni de publicidad."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:404
+#, elixir-autogen, elixir-format
+msgid "Sorteado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:137
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:141
+#, elixir-autogen, elixir-format
+msgid "Sortear"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:155
+#, elixir-autogen, elixir-format
+msgid "Sortear de prueba"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:276
+#, elixir-autogen, elixir-format
+msgid "Sorteas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:179
+#, elixir-autogen, elixir-format
+msgid "Sorteo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:419
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:478
+#, elixir-autogen, elixir-format
+msgid "Sorteo imposible con estos bloqueos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:155
+#, elixir-autogen, elixir-format
+msgid "Sí, archivar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:151
+#, elixir-autogen, elixir-format
+msgid "Sí, cancelar el grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:153
+#, elixir-autogen, elixir-format
+msgid "Sí, expulsar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:144
+#, elixir-autogen, elixir-format
+msgid "Sí, marcar abandono"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:152
+#, elixir-autogen, elixir-format
+msgid "Sí, salir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:150
+#, elixir-autogen, elixir-format
+msgid "Sí, sortear"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:154
+#, elixir-autogen, elixir-format
+msgid "Sí, transferir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:172
+#, elixir-autogen, elixir-format
+msgid "Talla M, me encanta el café de especialidad, nada de calcetines…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:159
+#, elixir-autogen, elixir-format
+msgid "Tallas, gustos, ideas, enlaces… Solo lo verá quien te regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:161
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:267
+#, elixir-autogen, elixir-format
+msgid "Tapar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:97
+#, elixir-autogen, elixir-format
+msgid "Te enviaremos un enlace de confirmación a la nueva dirección antes de aplicarlo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:32
+#, elixir-autogen, elixir-format
+msgid "Te han invitado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html.ex:27
+#, elixir-autogen, elixir-format
+msgid "Tiempo de espera agotado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:207
+#, elixir-autogen, elixir-format
+msgid "Tienes permiso para invitar. Expulsar, sortear y bloqueos lo lleva quien coordina."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:417
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:477
+#, elixir-autogen, elixir-format
+msgid "Todavía hay invitaciones pendientes."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:93
+#, elixir-autogen, elixir-format
+msgid "Todavía no estás en ningún grupo. Crea uno e invita a tu gente, o espera a que te llegue una invitación."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:161
+#, elixir-autogen, elixir-format
+msgid "Todo listo para sortear"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:67
+#, elixir-autogen, elixir-format
+msgid "Todos los grupos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:163
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:236
+#, elixir-autogen, elixir-format
+msgid "Todos regalan, todos reciben"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:201
+#, elixir-autogen, elixir-format
+msgid "Transferir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:195
+#, elixir-autogen, elixir-format
+msgid "Transferir la corona a…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:264
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:282
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:412
+#, elixir-autogen, elixir-format
+msgid "Tu amigo invisible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:132
+#, elixir-autogen, elixir-format
+msgid "Tu amigo invisible."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:173
+#, elixir-autogen, elixir-format
+msgid "Tu color secreto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:69
+#, elixir-autogen, elixir-format
+msgid "Tu contenido"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:25
+#, elixir-autogen, elixir-format
+msgid "Tu cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/user_session_controller.ex:22
+#, elixir-autogen, elixir-format
+msgid "Tu cuenta aún no está confirmada. Revisa tu correo o solicita el enlace de nuevo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/user_confirmation_controller.ex:18
+#, elixir-autogen, elixir-format
+msgid "Tu cuenta ya estaba confirmada. Ya puedes iniciar sesión."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:28
+#, elixir-autogen, elixir-format
+msgid "Tu cuenta:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:44
+#, elixir-autogen, elixir-format
+msgid "Tu email nunca se enseña a los demás: solo ven tu nombre y tu inicial."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:241
+#, elixir-autogen, elixir-format
+msgid "Tu grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:27
+#, elixir-autogen, elixir-format
+msgid "Tu nombre visible, tu email y tu contraseña."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:8
+#, elixir-autogen, elixir-format
+msgid "Tu sorteo te espera."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:157
+#, elixir-autogen, elixir-format
+msgid "Tu wishlist"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:142
+#, elixir-autogen, elixir-format
+msgid "Tus derechos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:34
+#, elixir-autogen, elixir-format
+msgid "Tus grupos:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:170
+#, elixir-autogen, elixir-format
+msgid "Tus ideas de regalo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/postdraw_components.ex:223
+#, elixir-autogen, elixir-format
+msgid "Tus opciones"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:20
+#, elixir-autogen, elixir-format
+msgid "Tus partidas de Amigo Invisible y las invitaciones que te han enviado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:221
+#, elixir-autogen, elixir-format
+msgid "Términos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:4
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:64
+#, elixir-autogen, elixir-format
+msgid "Términos de uso"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:125
+#, elixir-autogen, elixir-format
+msgid "Tú pones las reglas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:160
+#, elixir-autogen, elixir-format
+msgid "Un grupo cancelado ya no se puede editar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:74
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/confirmation_instructions.ex:10
+#, elixir-autogen, elixir-format
+msgid "Un paso y dentro."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:32
+#, elixir-autogen, elixir-format
+msgid "Una cuenta por persona y por email."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:474
+#, elixir-autogen, elixir-format
+msgid "Vais a quedar 2 y os regalaréis entre vosotros: confírmalo marcando la casilla."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:78
+#, elixir-autogen, elixir-format
+msgid "Ver archivados"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:418
+#, elixir-autogen, elixir-format
+msgid "Verde sí. Nada de jerséis, porfa."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:76
+#, elixir-autogen, elixir-format
+msgid "Verde 💚"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:148
+#, elixir-autogen, elixir-format
+msgid "Vista previa de la invitación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/confirmation_instructions.ex:44
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/forgot_password.ex:37
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/reset_password.ex:52
+#, elixir-autogen, elixir-format
+msgid "Volver a iniciar sesión"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/edit.ex:23
+#, elixir-autogen, elixir-format
+msgid "Volver al grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/error_html/404.html.heex:15
+#, elixir-autogen, elixir-format
+msgid "Volver al inicio"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:172
+#, elixir-autogen, elixir-format
+msgid "Wishlist de quien te toca"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:526
+#, elixir-autogen, elixir-format
+msgid "Wishlist guardada."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:161
+#, elixir-autogen, elixir-format
+msgid "Ya está cerrada (pasó la fecha de entrega)."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:151
+#, elixir-autogen, elixir-format
+msgid "Ya le tocó el año pasado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:612
+#, elixir-autogen, elixir-format
+msgid "Ya no perteneces a ese grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:372
+#, elixir-autogen, elixir-format
+msgid "Ya no puede invitar a este grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:462
+#, elixir-autogen, elixir-format
+msgid "Ya no se puede hacer eso."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:370
+#, elixir-autogen, elixir-format
+msgid "Ya no tienes acceso a esta conversación."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:373
+#, elixir-autogen, elixir-format
+msgid "Ya puede invitar a este grupo (solo invitar)."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:646
+#, elixir-autogen, elixir-format
+msgid "Ya son miembros de este grupo: "
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:70
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:45
+#, elixir-autogen, elixir-format
+msgid "Ya tengo cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:46
+#, elixir-autogen, elixir-format
+msgid "a quién regala"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:106
+#, elixir-autogen, elixir-format
+msgid "a quién regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:515
+#, elixir-autogen, elixir-format
+msgid "abr"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:95
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/member_components.ex:24
+#, elixir-autogen, elixir-format
+msgid "aceptados"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:519
+#, elixir-autogen, elixir-format
+msgid "ago"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:70
+#, elixir-autogen, elixir-format
+msgid "color secreto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:523
+#, elixir-autogen, elixir-format
+msgid "dic"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:32
+#, elixir-autogen, elixir-format
+msgid "el buzón local"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:45
+#, elixir-autogen, elixir-format
+msgid "el resultado del sorteo, los bloqueos, tu color secreto (modalidad ciega), tu wishlist y los mensajes de los chats anónimos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:512
+#, elixir-autogen, elixir-format
+msgid "ene"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:513
+#, elixir-autogen, elixir-format
+msgid "feb"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:20
+#, elixir-autogen, elixir-format
+msgid "gratis."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:94
+#, elixir-autogen, elixir-format
+msgid "guardado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:518
+#, elixir-autogen, elixir-format
+msgid "jul"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:517
+#, elixir-autogen, elixir-format
+msgid "jun"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:41
+#, elixir-autogen, elixir-format
+msgid "los emails que el organizador introduce para invitar a otras personas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:51
+#, elixir-autogen, elixir-format
+msgid "los necesarios para mantener tu sesión y la seguridad del servicio."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:514
+#, elixir-autogen, elixir-format
+msgid "mar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:516
+#, elixir-autogen, elixir-format
+msgid "may"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:95
+#, elixir-autogen, elixir-format
+msgid "mínimo 3"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:281
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:297
+#, elixir-autogen, elixir-format
+msgid "no regala a"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:35
+#, elixir-autogen, elixir-format
+msgid "nombre del grupo, modalidad, presupuesto, fecha y lugar de entrega y mensaje de bienvenida, si los activas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:29
+#, elixir-autogen, elixir-format
+msgid "nombre visible, email y contraseña (guardada cifrada, nunca en claro). Si entras con Google, recibimos tu nombre y tu email verificado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:522
+#, elixir-autogen, elixir-format
+msgid "nov"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:41
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:28
+#, elixir-autogen, elixir-format
+msgid "o"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:521
+#, elixir-autogen, elixir-format
+msgid "oct"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:95
+#, elixir-autogen, elixir-format
+msgid "pendientes"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:520
+#, elixir-autogen, elixir-format
+msgid "sep"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:104
+#, elixir-autogen, elixir-format
+msgid "sus dos colores secretos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:41
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/new.ex:158
+#, elixir-autogen, elixir-format
+msgid "te ha invitado a jugar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:114
+#, elixir-autogen, elixir-format
+msgid "te han invitado a jugar. Echa un ojo a los detalles: si aceptas, entrarás al lobby con el resto hasta que quien coordina haga el sorteo. Nadie más que tú con este email puede aceptar esta invitación."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:71
+#, elixir-autogen, elixir-format
+msgid "y el regalo se etiqueta con el color destino."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:78
+#, elixir-autogen, elixir-format
+msgid "y sortea"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/user_session_controller.ex:7
+#, elixir-autogen, elixir-format
+msgid "¡Bienvenido de nuevo!"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:289
+#, elixir-autogen, elixir-format
+msgid "¡Bienvenido! Ya estás dentro del grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/dashboard_live.ex:187
+#, elixir-autogen, elixir-format
+msgid "¡Invitación aceptada! Ya estás dentro."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:452
+#, elixir-autogen, elixir-format
+msgid "¡Sorteo hecho! Cada uno ya ve lo suyo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:86
+#, elixir-autogen, elixir-format
+msgid "¡Te ha tocado regalar a…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:96
+#, elixir-autogen, elixir-format
+msgid "¿Archivar el grupo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:92
+#, elixir-autogen, elixir-format
+msgid "¿Cancelar el grupo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:94
+#, elixir-autogen, elixir-format
+msgid "¿Expulsar a esta persona?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:47
+#, elixir-autogen, elixir-format
+msgid "¿Hace falta cuenta para jugar?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:91
+#, elixir-autogen, elixir-format
+msgid "¿Hacer el sorteo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:85
+#, elixir-autogen, elixir-format
+msgid "¿Marcar el abandono?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:16
+#, elixir-autogen, elixir-format
+msgid "¿No tienes cuenta?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/confirmation_instructions.ex:15
+#, elixir-autogen, elixir-format
+msgid "¿Problemas para confirmar tu cuenta? Indica tu email y te enviamos un enlace nuevo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:59
+#, elixir-autogen, elixir-format
+msgid "¿Qué pasa en la modalidad ciega?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:93
+#, elixir-autogen, elixir-format
+msgid "¿Salir del grupo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:55
+#, elixir-autogen, elixir-format
+msgid "¿Se puede repetir el sorteo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:416
+#, elixir-autogen, elixir-format
+msgid "¿Te va el verde, o lo tienes muy visto?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/confirm_dialog.ex:95
+#, elixir-autogen, elixir-format
+msgid "¿Transferir la coordinación?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:128
+#, elixir-autogen, elixir-format
+msgid "¿Una pareja que no debería tocarse entre sí? Bloquéala. El sorteo cumple cada bloqueo, nadie se toca a sí mismo y, si alguien se baja después, la cadena se repara sin repetir el sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:16
+#, elixir-autogen, elixir-format
+msgid "¿Ya tienes cuenta?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:242
+#, elixir-autogen, elixir-format
+msgid "“X no regala a Y” es direccional: para que una pareja no se regale entre sí, crea los dos sentidos (Ana → Bruno y Bruno → Ana). Nadie más ve esta lista."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:482
+#, elixir-autogen, elixir-format
+msgid "%{inviter} te ha invitado a \"%{name}\". Acepta y entra en el sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:489
+#, elixir-autogen, elixir-format
+msgid "%{inviter} te ha invitado al grupo \"%{name}\" de Amigo Invisible."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:553
+#, elixir-autogen, elixir-format
+msgid "Alguien abandonó el grupo \"%{name}\" y el sorteo se ha reparado sin repetirlo. Tu conversación anónima se ha reasignado: entra para verla."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:549
+#, elixir-autogen, elixir-format
+msgid "Alguien se ha bajado y la cadena se ha reparado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:77
+#, elixir-autogen, elixir-format
+msgid "Bienvenido a Quién es mi amigo invisible. Confirma tu cuenta para poder entrar, crear grupos y aceptar invitaciones."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:476
+#, elixir-autogen, elixir-format
+msgid "Cada persona verá el nombre de a quién regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:117
+#, elixir-autogen, elixir-format
+msgid "Confirma el cambio para empezar a usar esta dirección."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:72
+#, elixir-autogen, elixir-format
+msgid "Confirma tu cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:116
+#, elixir-autogen, elixir-format
+msgid "Confirma tu nuevo email"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:118
+#, elixir-autogen, elixir-format
+msgid "Confirma tu nuevo email."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:125
+#, elixir-autogen, elixir-format
+msgid "Confirmar el cambio"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:81
+#, elixir-autogen, elixir-format
+msgid "Confirmar mi cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:499
+#, elixir-autogen, elixir-format
+msgid "Cómo se juega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:523
+#, elixir-autogen, elixir-format
+msgid "Descubrir a quién regalo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:559
+#, elixir-autogen, elixir-format
+msgid "El anonimato se mantiene: nadie sabe más de lo que debe."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:469
+#, elixir-autogen, elixir-format
+msgid "El creador del grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:532
+#, elixir-autogen, elixir-format
+msgid "El sorteo de \"%{name}\" ya está hecho. Entra a ver %{reveal} y habla con tu amigo invisible por el chat anónimo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:102
+#, elixir-autogen, elixir-format
+msgid "Elegir contraseña nueva"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:96
+#, elixir-autogen, elixir-format
+msgid "Elige una contraseña nueva para tu cuenta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:504
+#, elixir-autogen, elixir-format
+msgid "Entra con este mismo email (o crea tu cuenta con él) y la invitación te estará esperando."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_system_catalog.ex:21
+#, elixir-autogen, elixir-format
+msgid "Esta conversación se ha cerrado porque alguien abandonó el grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_system_catalog.ex:22
+#, elixir-autogen, elixir-format
+msgid "Esta conversación se reasignó porque alguien abandonó el grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:573
+#, elixir-autogen, elixir-format
+msgid "Fecha"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:100
+#, elixir-autogen, elixir-format
+msgid "Has pedido restablecer tu contraseña. Elige una nueva en el enlace de abajo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:121
+#, elixir-autogen, elixir-format
+msgid "Has pedido usar esta dirección en tu cuenta. Confírmalo y a partir de ahora te escribiremos aquí."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:76
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:99
+#, elixir-autogen, elixir-format
+msgid "Hola %{name}:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:120
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:488
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:531
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:552
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:584
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:604
+#, elixir-autogen, elixir-format
+msgid "Hola:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:581
+#, elixir-autogen, elixir-format
+msgid "Hoy se abren los regalos. Que no se te olvide el tuyo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:497
+#, elixir-autogen, elixir-format
+msgid "Invita"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:480
+#, elixir-autogen, elixir-format
+msgid "Invitación a un Amigo Invisible: %{name}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:550
+#, elixir-autogen, elixir-format
+msgid "La cadena se ha reparado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:585
+#, elixir-autogen, elixir-format
+msgid "La entrega de \"%{name}\" es hoy, %{date}. Repasa los detalles y lleva tu regalo bien etiquetado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:605
+#, elixir-autogen, elixir-format
+msgid "La entrega de \"%{name}\" será el %{date}. Aún estás a tiempo de afinar el regalo: pide las últimas pistas por el chat."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_system_catalog.ex:23
+#, elixir-autogen, elixir-format
+msgid "La fecha/lugar de entrega ha cambiado: %{details}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:498
+#, elixir-autogen, elixir-format
+msgid "Modalidad"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:475
+#, elixir-autogen, elixir-format
+msgid "Nadie sabrá a quién regala: se juega con colores secretos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:601
+#, elixir-autogen, elixir-format
+msgid "Quedan pocos días para la entrega. ¿Tienes ya el regalo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:597
+#, elixir-autogen, elixir-format
+msgid "Recordatorio: la entrega de %{name} es el %{date}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:611
+#, elixir-autogen, elixir-format
+msgid "Repasar los detalles"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:95
+#, elixir-autogen, elixir-format
+msgid "Restablece tu contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:602
+#, elixir-autogen, elixir-format
+msgid "Se acerca la entrega."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:82
+#, elixir-autogen, elixir-format
+msgid "Si no creaste esta cuenta, ignora este correo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:507
+#, elixir-autogen, elixir-format
+msgid "Si no esperabas este correo, ignóralo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:103
+#, elixir-autogen, elixir-format
+msgid "Si no fuiste tú, ignora este correo: tu contraseña no cambiará."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:126
+#, elixir-autogen, elixir-format
+msgid "Si no pediste este cambio, ignora este correo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/mail.ex:196
+#, elixir-autogen, elixir-format
+msgid "Solo lo ves tú, dentro de la app."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:540
+#, elixir-autogen, elixir-format
+msgid "Solo tú ves tu asignación. No la reenvíes: el secreto es el juego."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:522
+#, elixir-autogen, elixir-format
+msgid "Te ha tocado regalar a"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:486
+#, elixir-autogen, elixir-format
+msgid "Te han invitado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:548
+#, elixir-autogen, elixir-format
+msgid "Tu asignación en %{name} ha cambiado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:519
+#, elixir-autogen, elixir-format
+msgid "Tu color destino es"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/accounts/user_notifier.ex:73
+#, elixir-autogen, elixir-format
+msgid "Un clic y ya puedes montar (o unirte a) tu sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:502
+#, elixir-autogen, elixir-format
+msgid "Ver la invitación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:591
+#, elixir-autogen, elixir-format
+msgid "Ver los detalles"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:519
+#, elixir-autogen, elixir-format
+msgid "Ver mi color"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:558
+#, elixir-autogen, elixir-format
+msgid "Ver mi conversación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:528
+#, elixir-autogen, elixir-format
+msgid "Ya puedes entrar a ver %{reveal}. Solo tú lo ves."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:522
+#, elixir-autogen, elixir-format
+msgid "a quién te toca regalar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:444
+#, elixir-autogen, elixir-format
+msgid "abril"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:448
+#, elixir-autogen, elixir-format
+msgid "agosto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:424
+#, elixir-autogen, elixir-format
+msgid "ciega por colores"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:423
+#, elixir-autogen, elixir-format
+msgid "clásica"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:435
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:435
+#, elixir-autogen, elixir-format
+msgid "de"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:452
+#, elixir-autogen, elixir-format
+msgid "diciembre"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:441
+#, elixir-autogen, elixir-format
+msgid "enero"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:442
+#, elixir-autogen, elixir-format
+msgid "febrero"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:447
+#, elixir-autogen, elixir-format
+msgid "julio"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:446
+#, elixir-autogen, elixir-format
+msgid "junio"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:443
+#, elixir-autogen, elixir-format
+msgid "marzo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:445
+#, elixir-autogen, elixir-format
+msgid "mayo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:451
+#, elixir-autogen, elixir-format
+msgid "noviembre"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:450
+#, elixir-autogen, elixir-format
+msgid "octubre"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:449
+#, elixir-autogen, elixir-format
+msgid "septiembre"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/mail.ex:76
+#, elixir-autogen, elixir-format
+msgid "solo lo ves dentro de la app"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:519
+#, elixir-autogen, elixir-format
+msgid "tu color destino"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:582
+#, elixir-autogen, elixir-format
+msgid "¡Hoy es el día!"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:580
+#, elixir-autogen, elixir-format
+msgid "¡Hoy es la entrega de %{name}!"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:527
+#, elixir-autogen, elixir-format
+msgid "¡Sorteo hecho en %{name}!"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/notifications.ex:529
+#, elixir-autogen, elixir-format
+msgid "¡Sorteo hecho!"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/mail.ex:139
+#, elixir-autogen, elixir-format
+msgid "¿No funciona el botón? Copia este enlace en tu navegador:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:143
+#, elixir-autogen, elixir-format
+msgid "%{a} y %{b} son pareja"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:150
+#, elixir-autogen, elixir-format
+msgid "%{giver} no regala a %{receiver}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:165
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:239
+#, elixir-autogen, elixir-format
+msgid "Bloqueos cumplidos: %{done} de %{total}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:68
+#, elixir-autogen, elixir-format
+msgid "Otro boleto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:167
+#, elixir-autogen, elixir-format
+msgid "Sin bloqueos: cualquier combinación vale"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:210
+#, elixir-autogen, elixir-format
+msgid "%{count} mensaje sin leer"
+msgid_plural "%{count} mensajes sin leer"
+msgstr[0] ""
+msgstr[1] ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:270
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:288
+#, elixir-autogen, elixir-format
+msgid "A quien regalabas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:286
+#, elixir-autogen, elixir-format
+msgid "A quien regalas (%{color})"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:116
+#, elixir-autogen, elixir-format
+msgid "Aún no hay chats"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:190
+#, elixir-autogen, elixir-format
+msgid "Aún no hay mensajes. Rompe el hielo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:222
+#, elixir-autogen, elixir-format
+msgid "Cerrado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:74
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:89
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:233
+#, elixir-autogen, elixir-format
+msgid "Chats"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:118
+#, elixir-autogen, elixir-format
+msgid "Los chats aparecen cuando se hace el sorteo de un grupo: uno con quien te toca y otro con tu amigo invisible."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts.ex:77
+#, elixir-autogen, elixir-format
+msgid "Nuevo mensaje"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:25
+#, elixir-autogen, elixir-format
+msgid "Todas tus conversaciones anónimas, de todos tus grupos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:23
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:28
+#, elixir-autogen, elixir-format
+msgid "Tus chats"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:192
+#, elixir-autogen, elixir-format
+msgid "Tú:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:123
+#, elixir-autogen, elixir-format
+msgid "Ver mis grupos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:50
+#, elixir-autogen, elixir-format
+msgid "Activados en este navegador. Te avisaremos cuando te escriban y no tengas la app abierta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:103
+#, elixir-autogen, elixir-format
+msgid "Activar avisos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_controller.ex:39
+#, elixir-autogen, elixir-format
+msgid "Amigo invisible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:43
+#, elixir-autogen, elixir-format
+msgid "Avisos con la app cerrada"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:104
+#, elixir-autogen, elixir-format
+msgid "Desactivar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:60
+#, elixir-autogen, elixir-format
+msgid "En iPhone y iPad: pulsa Compartir y «Añadir a pantalla de inicio», abre la web desde ese icono y activa aquí los avisos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:65
+#, elixir-autogen, elixir-format
+msgid "Este navegador no admite notificaciones."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:55
+#, elixir-autogen, elixir-format
+msgid "Has bloqueado las notificaciones de esta web. Puedes permitirlas en los ajustes del navegador (el icono junto a la dirección)."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:68
+#, elixir-autogen, elixir-format
+msgid "No se han podido activar. Inténtalo de nuevo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/push.ex:262
+#, elixir-autogen, elixir-format
+msgid "Nuevo mensaje · %{who}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:105
+#, elixir-autogen, elixir-format
+msgid "Un momento…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:142
+#, elixir-autogen, elixir-format
+msgid "Escribe sin dar nombres…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/push.ex:276
+#, elixir-autogen, elixir-format
+msgid "Así te avisaremos cuando te escriban y no tengas la app abierta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:76
+#, elixir-autogen, elixir-format
+msgid "Aviso enviado. Si no te aparece, revisa que las notificaciones de esta app o del navegador estén permitidas en los ajustes del móvil."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible/push.ex:275
+#, elixir-autogen, elixir-format
+msgid "Avisos activados"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:74
+#, elixir-autogen, elixir-format
+msgid "Enviando un aviso de prueba…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:81
+#, elixir-autogen, elixir-format
+msgid "No se ha podido enviar el aviso. Desactívalos y vuelve a activarlos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:95
+#, elixir-autogen, elixir-format
+msgid "Probar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:45
+#, elixir-autogen, elixir-format
+msgid "Una notificación del navegador cuando te escriban y no tengas la app abierta. Si te escriben varios mensajes seguidos, suena como mucho una vez por minuto."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:255
+#, elixir-autogen, elixir-format
+msgid "Chat"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/conversation_live.ex:278
+#, elixir-autogen, elixir-format
+msgid "Chat · %{group}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:184
+#, elixir-autogen, elixir-format
+msgid "Grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:168
+#, elixir-autogen, elixir-format
+msgid "Menú"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:334
+#, elixir-autogen, elixir-format
+msgid "Emails añadidos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:202
+#, elixir-autogen, elixir-format
+msgid "Escribe cada email y pulsa Enter (o coma). También puedes pegar una lista entera."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:328
+#, elixir-autogen, elixir-format
+msgid "Eso no parece un email. Corrígelo antes de añadirlo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:356
+#, elixir-autogen, elixir-format
+msgid "Pulsa Enter o coma tras cada email."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:327
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:344
+#, elixir-autogen, elixir-format
+msgid "nombre@ejemplo.com"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:194
+#, elixir-autogen, elixir-format
+msgid "Amigo invisible online"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:48
+#, elixir-autogen, elixir-format
+msgid "Amigo invisible online gratis: sorteo y chat anónimo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:27
+#, elixir-autogen, elixir-format
+msgid "Amigo invisible online y gratis. Crea el grupo, invita por email o con un enlace y sortea. Luego habláis en secreto para acertar el regalo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:169
+#, elixir-autogen, elixir-format
+msgid "Chat anónimo con tu amigo invisible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:86
+#, elixir-autogen, elixir-format
+msgid "Condiciones de uso de Quién es mi amigo invisible, el sorteo de amigo invisible online."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:44
+#, elixir-autogen, elixir-format
+msgid "Creas el grupo, invitas a la gente por email o compartiendo un enlace (por WhatsApp, por ejemplo) y, cuando han aceptado al menos tres personas, sorteas. Cada cual ve solo a quién le regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:168
+#, elixir-autogen, elixir-format
+msgid "Exclusiones: parejas que no se regalan entre sí"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:167
+#, elixir-autogen, elixir-format
+msgid "Invitaciones por email o con un enlace para WhatsApp"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:267
+#, elixir-autogen, elixir-format
+msgid "Invitas por email o enlace"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:172
+#, elixir-autogen, elixir-format
+msgid "Mensajes cifrados"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:170
+#, elixir-autogen, elixir-format
+msgid "Modalidad ciega por colores"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:269
+#, elixir-autogen, elixir-format
+msgid "Mándales un email o comparte el enlace del grupo por WhatsApp. Puedes bloquear combinaciones, como una pareja."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:71
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:91
+#, elixir-autogen, elixir-format
+msgid "Organiza tu amigo invisible online y gratis: invita por email o con un enlace, sortea con exclusiones y chatea en secreto para acertar con el regalo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:148
+#, elixir-autogen, elixir-format
+msgid "Quién es mi amigo invisible: sorteo de amigo invisible online con chat anónimo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:81
+#, elixir-autogen, elixir-format
+msgid "Qué datos guarda Quién es mi amigo invisible, para qué y cómo protegemos los chats y las wishlists."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:165
+#, elixir-autogen, elixir-format
+msgid "Sorteo de amigo invisible al instante"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:40
+#, elixir-autogen, elixir-format
+msgid "Sí, totalmente gratis y sin anuncios. Crea todos los grupos que quieras: familia, amigos, la oficina…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:52
+#, elixir-autogen, elixir-format
+msgid "Sí. Antes del sorteo puedes bloquear combinaciones y el sorteo las respeta todas: nunca les tocará regalarse entre ellos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:64
+#, elixir-autogen, elixir-format
+msgid "Sí: amigo invisible, amigo secreto o Secret Santa, es el mismo juego de regalos. Y los chats se guardan cifrados."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:171
+#, elixir-autogen, elixir-format
+msgid "Wishlist para acertar con el regalo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:100
+#, elixir-autogen, elixir-format
+msgid "amigo invisible, amigo invisible online, sorteo amigo invisible, amigo invisible gratis, generador de amigo invisible, amigo secreto, amigo secreto online, sorteo de regalos, regalos de navidad, amigo invisible por whatsapp, amigo invisible por email, amigo invisible con exclusiones, amigo invisible empresa, amigo invisible familia, amigo invisible anónimo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:13
+#, elixir-autogen, elixir-format
+msgid "sorteo del amigo invisible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:43
+#, elixir-autogen, elixir-format
+msgid "¿Cómo funciona el sorteo de amigo invisible online?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:39
+#, elixir-autogen, elixir-format
+msgid "¿Es gratis?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:63
+#, elixir-autogen, elixir-format
+msgid "¿Es lo mismo que el amigo secreto?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:51
+#, elixir-autogen, elixir-format
+msgid "¿Puedo evitar que una pareja se regale entre sí?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:388
+#, elixir-autogen, elixir-format
+msgid "Amigo invisible «%{group}»"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:432
+#, elixir-autogen, elixir-format
+msgid "Cambiar enlace"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:422
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:315
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:691
+#, elixir-autogen, elixir-format
+msgid "Compartir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:376
+#, elixir-autogen, elixir-format
+msgid "Compártelo por WhatsApp o donde quieras: quien lo abra se apunta con su cuenta. Si entra alguien que no toca, puedes expulsarle."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:404
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:671
+#, elixir-autogen, elixir-format
+msgid "Copiar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:454
+#, elixir-autogen, elixir-format
+msgid "Creando…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:63
+#, elixir-autogen, elixir-format
+msgid "Crear cuenta y unirme"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:456
+#, elixir-autogen, elixir-format
+msgid "Crear enlace de invitación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:430
+#, elixir-autogen, elixir-format
+msgid "El enlace actual dejará de funcionar. ¿Crear uno nuevo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:25
+#, elixir-autogen, elixir-format
+msgid "El sorteo de «%{group}» ya se hizo o el grupo se canceló. Si deberías estar, habla con quien organiza."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:398
+#, elixir-autogen, elixir-format
+msgid "Enlace de invitación"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:398
+#, elixir-autogen, elixir-format
+msgid "Enlace listo: compártelo con quien quieras."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:52
+#, elixir-autogen, elixir-format
+msgid "Enlace no válido"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/show.ex:422
+#, elixir-autogen, elixir-format
+msgid "Enlace nuevo creado. El anterior ya no funciona."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:52
+#, elixir-autogen, elixir-format
+msgid "Entrarás como %{name} (%{email})."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:8
+#, elixir-autogen, elixir-format
+msgid "Este enlace no es válido"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:77
+#, elixir-autogen, elixir-format
+msgid "Este enlace ya no es válido. Pide uno nuevo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:23
+#, elixir-autogen, elixir-format
+msgid "Este grupo ya no admite gente"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:15
+#, elixir-autogen, elixir-format
+msgid "Ir al inicio"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:374
+#, elixir-autogen, elixir-format
+msgid "O invita con un enlace"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:10
+#, elixir-autogen, elixir-format
+msgid "Puede que quien organiza lo haya cambiado. Pídele el enlace nuevo o que te invite por email."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/group_components.ex:494
+#, elixir-autogen, elixir-format
+msgid "Quien organiza te sacó de este grupo. Pídele que vuelva a invitarte."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:40
+#, elixir-autogen, elixir-format
+msgid "Te invitan al amigo invisible «%{group}»"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:48
+#, elixir-autogen, elixir-format
+msgid "Unirme al grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:69
+#, elixir-autogen, elixir-format
+msgid "Ya estabas en este grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_html/show.html.heex:37
+#, elixir-autogen, elixir-format
+msgid "te invita a su amigo invisible. Únete y espera al sorteo: nadie sabrá quién te toca hasta entonces."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/group_live/lobby_components.ex:390
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:74
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:297
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:657
+#, elixir-autogen, elixir-format
+msgid "¡Copiado!"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:68
+#, elixir-autogen, elixir-format
+msgid "¡Ya estás dentro! Ahora, a esperar el sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:38
+#, elixir-autogen, elixir-format
+msgid "Únete a «%{group}»"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/invite_card.ex:63
+#, elixir-autogen, elixir-format
+msgid "Apúntate aquí y espera al sorteo:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:117
+#, elixir-autogen, elixir-format
+msgid "Apúntate con tu cuenta y espera al sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:45
+#, elixir-autogen, elixir-format
+msgid "Invitación al amigo invisible «%{group}»"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/join_controller.ex:109
+#: lib/quien_es_mi_amigo_invisible_web/invite_card.ex:31
+#, elixir-autogen, elixir-format
+msgid "Organiza %{name}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/invite_card.ex:29
+#, elixir-autogen, elixir-format
+msgid "Te invitan al amigo invisible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/invite_card.ex:61
+#, elixir-autogen, elixir-format
+msgid "¡Te invito a mi amigo invisible «%{group}»!"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/invite_card.ex:35
+#, elixir-autogen, elixir-format
+msgid "¿A quién te tocará?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/invite_card.ex:36
+#, elixir-autogen, elixir-format
+msgid "Únete al sorteo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/settings.ex:280
+#, elixir-autogen, elixir-format
+msgid "No hemos podido enviar el email de confirmación. Inténtalo de nuevo en unos minutos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/registration.ex:139
+#, elixir-autogen, elixir-format
+msgid "Tu cuenta está creada, pero no hemos podido enviarte el email de confirmación. Pídelo de nuevo en unos minutos con «¿No te ha llegado el email de confirmación?», aquí debajo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/user_live/login.ex:92
+#, elixir-autogen, elixir-format
+msgid "¿No te ha llegado el email de confirmación?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:137
+#, elixir-autogen, elixir-format
+msgid "Grupos archivados"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:188
+#, elixir-autogen, elixir-format
+msgid "Sin mensajes."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/chats_live.ex:140
+#, elixir-autogen, elixir-format
+msgid "Solo lectura: estos chats ya no admiten mensajes nuevos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:442
+#, elixir-autogen, elixir-format
+msgid "%{claimed} de %{total} ya lo han visto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:257
+#, elixir-autogen, elixir-format
+msgid "%{name}, te toca regalar a…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:251
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:380
+#: lib/quien_es_mi_amigo_invisible_web/quick_draw_card.ex:90
+#, elixir-autogen, elixir-format
+msgid "1 persona"
+msgid_plural "%{count} personas"
+msgstr[0] ""
+msgstr[1] ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:416
+#, elixir-autogen, elixir-format
+msgid "20"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:76
+#, elixir-autogen, elixir-format
+msgid "Algo hecho a mano"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:80
+#, elixir-autogen, elixir-format
+msgid "Algo para su afición"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:51
+#, elixir-autogen, elixir-format
+msgid "Algo para su afición: cocina, deporte, plantas…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:79
+#, elixir-autogen, elixir-format
+msgid "Algo rico de comer o de beber"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:72
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:295
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:724
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:725
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:729
+#, elixir-autogen, elixir-format
+msgid "Amigo invisible «%{name}»"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:337
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:198
+#: lib/quien_es_mi_amigo_invisible_web/quick_draw_card.ex:25
+#, elixir-autogen, elixir-format
+msgid "Amigo invisible · Sorteo hecho"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:398
+#, elixir-autogen, elixir-format
+msgid "Amigos Navidad 2026"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:189
+#, elixir-autogen, elixir-format
+msgid "Borrar sorteo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:322
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:169
+#, elixir-autogen, elixir-format
+msgid "Cada nombre se descubre una sola vez y el móvil lo recuerda."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:27
+#, elixir-autogen, elixir-format
+msgid "Calcetines divertidos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:338
+#, elixir-autogen, elixir-format
+msgid "Cena de Navidad"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:28
+#, elixir-autogen, elixir-format
+msgid "Chocolate o turrón artesano"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:477
+#, elixir-autogen, elixir-format
+msgid "Con tu enlace privado lo vuelves a ver desde cualquier móvil o navegador. Es solo para ti: no lo compartas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:507
+#, elixir-autogen, elixir-format
+msgid "Con un grupo podéis pedir pistas sin desvelar quién es, apuntar wishlists, bloquear parejas o jugar a ciegas por colores."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:176
+#, elixir-autogen, elixir-format
+msgid "Crea un grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:579
+#, elixir-autogen, elixir-format
+msgid "Destapando…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/quick_draw_card.ex:52
+#, elixir-autogen, elixir-format
+msgid "El sorteo ya está hecho. Entra, elige tu nombre y descubre a quién regalas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html.ex:48
+#, elixir-autogen, elixir-format
+msgid "En los grupos, sí: cada persona entra con su email o con Google, y así hay chat anónimo y wishlists. Si solo queréis el sorteo, el sorteo rápido no pide cuenta ni email: compartes un enlace y cada uno descubre a quién regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:47
+#, elixir-autogen, elixir-format
+msgid "Entradas de cine, teatro o un concierto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:797
+#, elixir-autogen, elixir-format
+msgid "Ese nombre ya se ha descubierto. Si es el tuyo, pide a quien organiza que lo libere."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:495
+#, elixir-autogen, elixir-format
+msgid "Este navegador dejará de recordarlo. Solo podrás volver a verlo con tu enlace privado. ¿Seguro?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:36
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:702
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:874
+#, elixir-autogen, elixir-format
+msgid "Este sorteo no existe"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:39
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:81
+#, elixir-autogen, elixir-format
+msgid "Gorro, guantes o bufanda"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:166
+#, elixir-autogen, elixir-format
+msgid "Guárdalo para gestionar el sorteo desde otro móvil. No lo compartas: permite liberar nombres y borrar el sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:474
+#, elixir-autogen, elixir-format
+msgid "Guárdalo por si acaso"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:330
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:42
+#, elixir-autogen, elixir-format
+msgid "Hacer un sorteo rápido"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:76
+#, elixir-autogen, elixir-format
+msgid "Haz el sorteo del amigo invisible en un minuto, sin cuentas ni emails: escribe los nombres, comparte el enlace por WhatsApp y cada uno descubre a quién regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:52
+#, elixir-autogen, elixir-format
+msgid "Haz un sorteo rápido"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:149
+#, elixir-autogen, elixir-format
+msgid "Liberar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:143
+#, elixir-autogen, elixir-format
+msgid "Liberar a %{name}: su enlace deja de valer y el nombre se podrá descubrir otra vez. Úsalo si perdió el móvil o lo abrió otra persona. ¿Seguro?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:314
+#, elixir-autogen, elixir-format
+msgid "Listo en un minuto: nadie se registra."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:441
+#, elixir-autogen, elixir-format
+msgid "Nada de calcetines. Se abren después de cenar."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:397
+#, elixir-autogen, elixir-format
+msgid "Nombre del sorteo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:845
+#, elixir-autogen, elixir-format
+msgid "Nombre liberado: ya se puede volver a descubrir."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:152
+#, elixir-autogen, elixir-format
+msgid "Pendiente"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:39
+#, elixir-autogen, elixir-format
+msgid "Puede que el enlace esté mal copiado o que el sorteo ya se haya borrado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:873
+#, elixir-autogen, elixir-format
+msgid "Quien lo organizaba ha borrado este sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:123
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:439
+#, elixir-autogen, elixir-format
+msgid "Quién juega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:70
+#, elixir-autogen, elixir-format
+msgid "Ropa de abrigo de buena calidad"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:186
+#, elixir-autogen, elixir-format
+msgid "Se borrará el sorteo para todos y el enlace dejará de funcionar. ¿Seguro?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:318
+#, elixir-autogen, elixir-format
+msgid "Se sortea en el servidor: ni quien organiza ve las parejas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:165
+#, elixir-autogen, elixir-format
+msgid "Se sortea en el servidor: tampoco tú verás las parejas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:307
+#, elixir-autogen, elixir-format
+msgid "Si no os apetece crear cuentas, escribe los nombres, se sortea al momento y compartes un enlace por WhatsApp. Cada uno entra, elige su nombre y descubre a quién regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:302
+#, elixir-autogen, elixir-format
+msgid "Sin cuentas · Sin emails · Sin chat"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:460
+#, elixir-autogen, elixir-format
+msgid "Sorteando…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:462
+#, elixir-autogen, elixir-format
+msgid "Sortear y crear enlace"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:859
+#, elixir-autogen, elixir-format
+msgid "Sorteo borrado."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:130
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:153
+#: lib/quien_es_mi_amigo_invisible_web/components/layouts/root.html.heex:186
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:40
+#, elixir-autogen, elixir-format
+msgid "Sorteo rápido"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:55
+#, elixir-autogen, elixir-format
+msgid "Sorteo rápido de amigo invisible sin registro ni email"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/seo.ex:166
+#, elixir-autogen, elixir-format
+msgid "Sorteo rápido sin registro ni email"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:164
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:174
+#, elixir-autogen, elixir-format
+msgid "Tu enlace de organizador"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:486
+#, elixir-autogen, elixir-format
+msgid "Tu enlace privado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:48
+#, elixir-autogen, elixir-format
+msgid "Un altavoz bluetooth pequeño"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:31
+#, elixir-autogen, elixir-format
+msgid "Un juego de cartas de bolsillo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:49
+#, elixir-autogen, elixir-format
+msgid "Un juego de mesa para toda la familia"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:37
+#, elixir-autogen, elixir-format
+msgid "Un juego de mesa rápido para jugar en grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:50
+#, elixir-autogen, elixir-format
+msgid "Un kit de spa para casa"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:41
+#, elixir-autogen, elixir-format
+msgid "Un kit para preparar cócteles"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:78
+#, elixir-autogen, elixir-format
+msgid "Un libro con dedicatoria"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:36
+#, elixir-autogen, elixir-format
+msgid "Un libro de su autor o tema favorito"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:69
+#, elixir-autogen, elixir-format
+msgid "Un pequeño electrodoméstico de cocina"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:58
+#, elixir-autogen, elixir-format
+msgid "Un perfume o una colonia"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:40
+#, elixir-autogen, elixir-format
+msgid "Un puzle de 500 piezas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:71
+#, elixir-autogen, elixir-format
+msgid "Una cena en un buen restaurante"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:46
+#, elixir-autogen, elixir-format
+msgid "Una cesta de productos gourmet"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:68
+#, elixir-autogen, elixir-format
+msgid "Una cámara instantánea"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:66
+#, elixir-autogen, elixir-format
+msgid "Una escapada o una experiencia para dos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:77
+#, elixir-autogen, elixir-format
+msgid "Una experiencia en vez de un objeto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:56
+#, elixir-autogen, elixir-format
+msgid "Una experiencia: escape room, cata o taller"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:30
+#, elixir-autogen, elixir-format
+msgid "Una libreta bonita"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:61
+#, elixir-autogen, elixir-format
+msgid "Una lámpara o un objeto de diseño"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:59
+#, elixir-autogen, elixir-format
+msgid "Una mochila o un neceser de calidad"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:29
+#, elixir-autogen, elixir-format
+msgid "Una planta pequeña o un cactus"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:57
+#, elixir-autogen, elixir-format
+msgid "Una pulsera de actividad"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:26
+#, elixir-autogen, elixir-format
+msgid "Una taza con un mensaje que le haga gracia"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:38
+#, elixir-autogen, elixir-format
+msgid "Una vela aromática"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:67
+#, elixir-autogen, elixir-format
+msgid "Unos auriculares con cancelación de ruido"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_ideas.ex:60
+#, elixir-autogen, elixir-format
+msgid "Unos meses de suscripción: música, series o revistas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:512
+#, elixir-autogen, elixir-format
+msgid "Ver cómo funciona"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:346
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:305
+#, elixir-autogen, elixir-format
+msgid "Ver mi amigo invisible"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:134
+#, elixir-autogen, elixir-format
+msgid "Visto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:563
+#, elixir-autogen, elixir-format
+msgid "ya descubierto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:639
+#, elixir-autogen, elixir-format
+msgid "¡Sorteo hecho! Comparte el enlace con el grupo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:304
+#, elixir-autogen, elixir-format
+msgid "¿Con prisa? Sorteo rápido."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:506
+#, elixir-autogen, elixir-format
+msgid "¿El año que viene, con chat anónimo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:532
+#, elixir-autogen, elixir-format
+msgid "¿Quién eres?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:197
+#, elixir-autogen, elixir-format
+msgid "¿Quién juega?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:50
+#, elixir-autogen, elixir-format
+msgid "¿Sin cuentas ni emails?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:587
+#, elixir-autogen, elixir-format
+msgid "¿Tu nombre sale como descubierto y no has sido tú? Pide a quien organiza que lo libere."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:341
+#, elixir-autogen, elixir-format
+msgid "20 €"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/home.html.heex:342
+#, elixir-autogen, elixir-format
+msgid "24 dic"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:93
+#, elixir-autogen, elixir-format
+msgid "Cualquiera con el enlace ve esos datos y la lista de nombres, pero solo quien descubre un nombre ve a quién regala; quien organiza tampoco lo ve. Tu navegador guarda en su almacenamiento local una clave para volver a enseñártelo (y, si organizas, otra para gestionarlo). Nosotros solo guardamos una huella de esas claves, nunca la clave."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:88
+#, elixir-autogen, elixir-format
+msgid "El sorteo rápido no pide cuenta ni email. Guardamos el nombre del sorteo, los nombres que escribe quien lo organiza, el presupuesto, la fecha, el lugar y las notas si los pone, el resultado del sorteo y qué nombres se han descubierto ya."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:103
+#, elixir-autogen, elixir-format
+msgid "El sorteo se borra solo 60 días después de la fecha de entrega, o 6 meses después de crearlo si no tiene fecha. Quien organiza puede borrarlo antes desde su enlace."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:86
+#, elixir-autogen, elixir-format
+msgid "Sorteo rápido, sin cuenta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:5
+#, elixir-autogen, elixir-format
+msgid "Última actualización: 2 de diciembre de 2026"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/terms.html.heex:5
+#, elixir-autogen, elixir-format
+msgid "Última actualización: 29 de septiembre de 2026"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:115
+#, elixir-autogen, elixir-format
+msgid "%{claimed} de %{total} vistos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:382
+#, elixir-autogen, elixir-format
+msgid "1 bloqueo"
+msgid_plural "%{count} bloqueos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:357
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:454
+#, elixir-autogen, elixir-format
+msgid "Atrás"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:340
+#, elixir-autogen, elixir-format
+msgid "Añadir bloqueo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:235
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:238
+#, elixir-autogen, elixir-format
+msgid "Añadir persona"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:125
+#, elixir-autogen, elixir-format
+msgid "Detalles"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:728
+#, elixir-autogen, elixir-format
+msgid "Ej: Luis"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:727
+#, elixir-autogen, elixir-format
+msgid "Ej: Marta"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:729
+#, elixir-autogen, elixir-format
+msgid "Ej: Noa"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:592
+#, elixir-autogen, elixir-format
+msgid "Elige tu nombre"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:319
+#, elixir-autogen, elixir-format
+msgid "Elige tu nombre. Cada nombre se descubre una sola vez."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:725
+#, elixir-autogen, elixir-format
+msgid "Elige…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:322
+#, elixir-autogen, elixir-format
+msgid "En los dos sentidos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:42
+#, elixir-autogen, elixir-format
+msgid "Escribe los nombres, se sortea al momento y compartes un enlace. Cada uno elige su nombre y descubre a quién regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:112
+#, elixir-autogen, elixir-format
+msgid "Gestionar sorteo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:211
+#, elixir-autogen, elixir-format
+msgid "Libre"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:59
+#, elixir-autogen, elixir-format
+msgid "Manda el enlace al grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:236
+#, elixir-autogen, elixir-format
+msgid "Normas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:440
+#, elixir-autogen, elixir-format
+msgid "Normas o ideas para todos (opcional)"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:273
+#, elixir-autogen, elixir-format
+msgid "Opcional. Por ejemplo, que una pareja no se regale entre sí. El sorteo los cumplirá todos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:57
+#, elixir-autogen, elixir-format
+msgid "Organizas tú"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:730
+#, elixir-autogen, elixir-format
+msgid "Otro nombre"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:108
+#, elixir-autogen, elixir-format
+msgid "Para evitar abusos limitamos cuántos sorteos se crean desde una misma conexión. Para ello guardamos con cada sorteo una huella cifrada de la dirección IP desde la que se creó (no la IP en sí), que se borra junto con el sorteo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:119
+#, elixir-autogen, elixir-format
+msgid "Pasos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:345
+#, elixir-autogen, elixir-format
+msgid "Perfecto: hay sorteo posible con estos bloqueos."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:226
+#, elixir-autogen, elixir-format
+msgid "Personas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:221
+#, elixir-autogen, elixir-format
+msgid "Por decidir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:405
+#, elixir-autogen, elixir-format
+msgid "Presupuesto y entrega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:292
+#, elixir-autogen, elixir-format
+msgid "Quién"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:128
+#, elixir-autogen, elixir-format
+msgid "Quién lo ha visto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:647
+#, elixir-autogen, elixir-format
+msgid "Se han creado muchos sorteos desde esta conexión. Espera un rato y vuelve a intentarlo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:254
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:360
+#, elixir-autogen, elixir-format
+msgid "Siguiente"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:360
+#, elixir-autogen, elixir-format
+msgid "Sin bloqueos, seguir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:282
+#, elixir-autogen, elixir-format
+msgid "Sin bloqueos: a cualquiera le puede tocar cualquiera."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:38
+#, elixir-autogen, elixir-format
+msgid "Sin cuentas ni emails"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:572
+#, elixir-autogen, elixir-format
+msgid "Solo se descubre una vez y este navegador lo recordará."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:582
+#, elixir-autogen, elixir-format
+msgid "Soy %{name}: destapar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:544
+#, elixir-autogen, elixir-format
+msgid "Toca tu nombre. Mira solo el tuyo: el resto se daría cuenta."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:61
+#, elixir-autogen, elixir-format
+msgid "Tú tampoco ves las parejas: cada persona descubre solo la suya."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:199
+#, elixir-autogen, elixir-format
+msgid "Un nombre por casilla. Incluye el tuyo si juegas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:956
+#, elixir-autogen, elixir-format
+msgid "hasta %{amount} %{currency}"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:308
+#, elixir-autogen, elixir-format
+msgid "no se regalan entre sí"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:406
+#, elixir-autogen, elixir-format
+msgid "opcional"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:297
+#, elixir-autogen, elixir-format
+msgid "y"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:157
+#, elixir-autogen, elixir-format
+msgid "«Liberar» sirve si alguien perdió el móvil o abrió un nombre que no era el suyo."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:271
+#, elixir-autogen, elixir-format
+msgid "¿Algún bloqueo?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:500
+#, elixir-autogen, elixir-format
+msgid "¿No eres %{name}? Olvidar en este navegador"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:174
+#, elixir-autogen, elixir-format
+msgid "¿Queréis chat anónimo y wishlists?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:244
+#, elixir-autogen, elixir-format
+msgid "¿Tienes la lista en un mensaje? Pégala en una casilla, separada por comas."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:378
+#, elixir-autogen, elixir-format
+msgid "Últimos detalles"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/quick_draw_card.ex:32
+#, elixir-autogen, elixir-format
+msgid "Descúbrelo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/quick_draw_card.ex:72
+#, elixir-autogen, elixir-format
+msgid "Entra, elige tu nombre y descubre a quién le regalas:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/quick_draw_card.ex:70
+#, elixir-autogen, elixir-format
+msgid "Ya está hecho el sorteo del amigo invisible «%{name}»."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/quick_draw_card.ex:31
+#, elixir-autogen, elixir-format
+msgid "Ya está sorteado. ¿A quién le regalas?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:359
+#, elixir-autogen, elixir-format
+msgid "Guardada"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:370
+#, elixir-autogen, elixir-format
+msgid "Guardar lista"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:276
+#, elixir-autogen, elixir-format
+msgid "Lo que le haría ilusión"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/controllers/page_html/privacy.html.heex:98
+#, elixir-autogen, elixir-format
+msgid "Quien descubre su nombre puede escribir una lista de deseos. La guardamos cifrada y solo la ve quien le regala."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:357
+#, elixir-autogen, elixir-format
+msgid "Sin guardar"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:351
+#, elixir-autogen, elixir-format
+msgid "Talla M, me encanta el café, nada de calcetines…"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:333
+#, elixir-autogen, elixir-format
+msgid "Tallas, gustos, ideas, enlaces… Solo lo leerá quien te regala, y tú seguirás sin saber quién es."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:284
+#, elixir-autogen, elixir-format
+msgid "Todavía no ha escrito nada. Si lo hace, lo verás aquí."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:330
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:350
+#, elixir-autogen, elixir-format
+msgid "Tu lista de deseos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_shop.ex:90
+#, elixir-autogen, elixir-format
+msgid "Autocuidado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_shop.ex:86
+#, elixir-autogen, elixir-format
+msgid "Cocina y café"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_shop.ex:87
+#, elixir-autogen, elixir-format
+msgid "Juegos de mesa"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_shop.ex:88
+#, elixir-autogen, elixir-format
+msgid "Libros"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:415
+#, elixir-autogen, elixir-format
+msgid "Más ideas:"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_shop.ex:85
+#, elixir-autogen, elixir-format
+msgid "Regalos originales"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gift_shop.ex:89
+#, elixir-autogen, elixir-format
+msgid "Velas y deco"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:408
+#, elixir-autogen, elixir-format
+msgid "Ver ideas en Amazon"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:382
+#, elixir-autogen, elixir-format
+msgid "¿Sin ideas para regalar?"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:70
+#, elixir-autogen, elixir-format
+msgid "%{claimed}/%{count} descubiertos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:77
+#, elixir-autogen, elixir-format
+msgid "Organizas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:80
+#, elixir-autogen, elixir-format
+msgid "Por descubrir"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:88
+#, elixir-autogen, elixir-format
+msgid "Solo en este navegador: si lo borras o cambias de móvil, usa el enlace."
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:58
+#, elixir-autogen, elixir-format
+msgid "Tus sorteos en este dispositivo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/new.ex:78
+#, elixir-autogen, elixir-format
+msgid "Ya lo sabes"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/live/quick_draw_live/show.ex:83
+#, elixir-autogen, elixir-format
+msgid "Compartir enlace"
+msgstr ""

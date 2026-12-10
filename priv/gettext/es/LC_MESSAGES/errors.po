@@ -1,0 +1,298 @@
+## Errores estándar de Ecto/Phoenix: los msgid están en inglés (los
+## genera la librería) y se traducen al español aquí. Los mensajes
+## custom de la app ya nacen en español (idioma fuente) y no necesitan
+## entrada en este fichero.
+##
+## `msgid`s in this file come from POT (.pot) files.
+##
+## Do not add, change, or remove `msgid`s manually here as
+## they're tied to the ones in the corresponding POT file
+## (with the same domain).
+##
+## Use `mix gettext.extract --merge` or `mix gettext.merge`
+## to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+## From Ecto.Changeset.cast/4
+msgid "can't be blank"
+msgstr "no puede estar vacío"
+
+## From Ecto.Changeset.unique_constraint/3
+msgid "has already been taken"
+msgstr "ya está en uso"
+
+## From Ecto.Changeset.put_change/3
+msgid "is invalid"
+msgstr "no es válido"
+
+## From Ecto.Changeset.validate_acceptance/3
+msgid "must be accepted"
+msgstr "debe ser aceptado"
+
+## From Ecto.Changeset.validate_format/3
+msgid "has invalid format"
+msgstr "tiene un formato inválido"
+
+## From Ecto.Changeset.validate_subset/3
+msgid "has an invalid entry"
+msgstr "tiene una entrada inválida"
+
+## From Ecto.Changeset.validate_exclusion/3
+msgid "is reserved"
+msgstr "está reservado"
+
+## From Ecto.Changeset.validate_confirmation/3
+msgid "does not match confirmation"
+msgstr "no coincide con la confirmación"
+
+## From Ecto.Changeset.no_assoc_constraint/3
+msgid "is still associated with this entry"
+msgstr "sigue asociado a esta entrada"
+
+msgid "are still associated with this entry"
+msgstr "siguen asociados a esta entrada"
+
+## From Ecto.Changeset.validate_length/3
+msgid "should have %{count} item(s)"
+msgid_plural "should have %{count} item(s)"
+msgstr[0] "debe tener %{count} elemento"
+msgstr[1] "debe tener %{count} elementos"
+
+msgid "should be %{count} character(s)"
+msgid_plural "should be %{count} character(s)"
+msgstr[0] "debe tener %{count} carácter"
+msgstr[1] "debe tener %{count} caracteres"
+
+msgid "should be %{count} byte(s)"
+msgid_plural "should be %{count} byte(s)"
+msgstr[0] "debe tener %{count} byte"
+msgstr[1] "debe tener %{count} bytes"
+
+msgid "should have at least %{count} item(s)"
+msgid_plural "should have at least %{count} item(s)"
+msgstr[0] "debe tener al menos %{count} elemento"
+msgstr[1] "debe tener al menos %{count} elementos"
+
+msgid "should be at least %{count} character(s)"
+msgid_plural "should be at least %{count} character(s)"
+msgstr[0] "debe tener al menos %{count} carácter"
+msgstr[1] "debe tener al menos %{count} caracteres"
+
+msgid "should be at least %{count} byte(s)"
+msgid_plural "should be at least %{count} byte(s)"
+msgstr[0] "debe tener al menos %{count} byte"
+msgstr[1] "debe tener al menos %{count} bytes"
+
+msgid "should have at most %{count} item(s)"
+msgid_plural "should have at most %{count} item(s)"
+msgstr[0] "debe tener como máximo %{count} elemento"
+msgstr[1] "debe tener como máximo %{count} elementos"
+
+msgid "should be at most %{count} character(s)"
+msgid_plural "should be at most %{count} character(s)"
+msgstr[0] "debe tener como máximo %{count} carácter"
+msgstr[1] "debe tener como máximo %{count} caracteres"
+
+msgid "should be at most %{count} byte(s)"
+msgid_plural "should be at most %{count} byte(s)"
+msgstr[0] "debe tener como máximo %{count} byte"
+msgstr[1] "debe tener como máximo %{count} bytes"
+
+## From Ecto.Changeset.validate_number/3
+msgid "must be less than %{number}"
+msgstr "debe ser menor que %{number}"
+
+msgid "must be greater than %{number}"
+msgstr "debe ser mayor que %{number}"
+
+msgid "must be less than or equal to %{number}"
+msgstr "debe ser menor o igual que %{number}"
+
+msgid "must be greater than or equal to %{number}"
+msgstr "debe ser mayor o igual que %{number}"
+
+msgid "must be equal to %{number}"
+msgstr "debe ser igual a %{number}"
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:33
+#, elixir-autogen, elixir-format
+msgid "debe incluir al menos un número"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:32
+#, elixir-autogen, elixir-format
+msgid "debe incluir al menos una letra"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:35
+#, elixir-autogen, elixir-format
+msgid "debe ser clásica o ciega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:41
+#, elixir-autogen, elixir-format
+msgid "debe ser mayor que cero"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:38
+#, elixir-autogen, elixir-format
+msgid "debe tener como máximo 200 caracteres"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:39
+#, elixir-autogen, elixir-format
+msgid "debe tener como máximo 500 caracteres"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:29
+#, elixir-autogen, elixir-format
+msgid "debe tener entre 2 y 60 caracteres"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:36
+#, elixir-autogen, elixir-format
+msgid "debe tener entre 3 y 60 caracteres"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:31
+#, elixir-autogen, elixir-format
+msgid "debe tener entre 8 y 72 caracteres"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:26
+#, elixir-autogen, elixir-format
+msgid "es demasiado largo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:45
+#, elixir-autogen, elixir-format
+msgid "ese bloqueo ya existe"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:46
+#, elixir-autogen, elixir-format
+msgid "esta cuenta ya tiene una membresía en este grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:47
+#, elixir-autogen, elixir-format
+msgid "este participante ya tiene una conversación activa como giver"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:48
+#, elixir-autogen, elixir-format
+msgid "este participante ya tiene una conversación activa como receiver"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:40
+#, elixir-autogen, elixir-format
+msgid "falta el importe del presupuesto"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:43
+#, elixir-autogen, elixir-format
+msgid "falta la fecha de entrega"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:42
+#, elixir-autogen, elixir-format
+msgid "moneda no soportada"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:23
+#, elixir-autogen, elixir-format
+msgid "no coincide con la contraseña"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:37
+#, elixir-autogen, elixir-format
+msgid "no es editable en este estado del grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:28
+#, elixir-autogen, elixir-format
+msgid "no ha cambiado"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:25
+#, elixir-autogen, elixir-format
+msgid "no parece un email válido"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:30
+#, elixir-autogen, elixir-format
+msgid "no puede estar vacía"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:24
+#, elixir-autogen, elixir-format
+msgid "no puede estar vacío"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:49
+#, elixir-autogen, elixir-format
+msgid "no se puede bloquear a la misma persona (A → A)"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:50
+#, elixir-autogen, elixir-format
+msgid "un participante no puede regalarse a sí mismo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:27
+#, elixir-autogen, elixir-format
+msgid "ya tiene una cuenta asociada"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:51
+#, elixir-autogen, elixir-format
+msgid "ya tiene una invitación a este grupo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:54
+#, elixir-autogen, elixir-format
+msgid "como máximo 50 personas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:53
+#, elixir-autogen, elixir-format
+msgid "hacen falta al menos 3 personas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:55
+#, elixir-autogen, elixir-format
+msgid "«%{name}» es demasiado largo (máximo 40)"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:56
+#, elixir-autogen, elixir-format
+msgid "«%{name}» está repetido: añade una inicial para distinguirlos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:61
+#, elixir-autogen, elixir-format
+msgid "con estos bloqueos no hay forma de sortear: quita alguno"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:57
+#, elixir-autogen, elixir-format
+msgid "demasiados bloqueos"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:58
+#, elixir-autogen, elixir-format
+msgid "elige las dos personas de cada bloqueo"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:59
+#, elixir-autogen, elixir-format
+msgid "un bloqueo necesita dos personas distintas"
+msgstr ""
+
+#: lib/quien_es_mi_amigo_invisible_web/gettext_error_catalog.ex:60
+#, elixir-autogen, elixir-format
+msgid "«%{name}» ya no está en la lista"
+msgstr ""

@@ -1,0 +1,158 @@
+<Layouts.app flash={@flash} current_scope={@current_scope}>
+  <article id="legal-privacy" class="legal">
+    <header class="legal__head">
+      <h1 class="page-header__title">{gettext("Privacidad")}</h1>
+      <p class="legal__updated">{gettext("Última actualización: 2 de diciembre de 2026")}</p>
+      <p class="legal__lede">
+        {gettext(
+          "Lo justo para jugar al Amigo Invisible y nada más. Aquí te contamos qué datos guardamos, para qué y cómo pedirnos que los borremos."
+        )}
+      </p>
+    </header>
+
+    <section>
+      <h2>{gettext("Quién es responsable")}</h2>
+      <p>
+        {gettext("El responsable del tratamiento es Akorda (")}<a
+          href="https://akorda.es"
+          target="_blank"
+          rel="noopener"
+        >akorda.es</a>{gettext("). Para cualquier cuestión sobre tus datos escríbenos a")} <a href="mailto:support@akorda.es">support@akorda.es</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Qué datos guardamos")}</h2>
+      <ul>
+        <li>
+          <strong>{gettext("Tu cuenta:")}</strong>
+          {gettext(
+            "nombre visible, email y contraseña (guardada cifrada, nunca en claro). Si entras con Google, recibimos tu nombre y tu email verificado."
+          )}
+        </li>
+        <li>
+          <strong>{gettext("Tus grupos:")}</strong>
+          {gettext(
+            "nombre del grupo, modalidad, presupuesto, fecha y lugar de entrega y mensaje de bienvenida, si los activas."
+          )}
+        </li>
+        <li>
+          <strong>{gettext("Las invitaciones:")}</strong>
+          {gettext("los emails que el organizador introduce para invitar a otras personas.")}
+        </li>
+        <li>
+          <strong>{gettext("El juego:")}</strong>
+          {gettext(
+            "el resultado del sorteo, los bloqueos, tu color secreto (modalidad ciega), tu wishlist y los mensajes de los chats anónimos."
+          )}
+        </li>
+        <li>
+          <strong>{gettext("Datos técnicos:")}</strong>
+          {gettext("los necesarios para mantener tu sesión y la seguridad del servicio.")}
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>{gettext("Para qué los usamos")}</h2>
+      <ul>
+        <li>
+          {gettext("Prestarte el servicio: crear grupos, sortear y que funcionen los chats.")}
+        </li>
+        <li>
+          {gettext(
+            "Enviarte emails del propio juego: invitaciones, aviso de sorteo, cambios de asignación y recordatorios de la entrega."
+          )}
+        </li>
+        <li>{gettext("Mantener el servicio seguro y evitar abusos.")}</li>
+      </ul>
+      <p>
+        {gettext(
+          "No vendemos tus datos, no hacemos publicidad y no los usamos para perfilarte. La base legal es la ejecución del servicio que nos pides al crear tu cuenta y, para la seguridad, nuestro interés legítimo."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("El secreto, también con tus datos")}</h2>
+      <p>
+        {gettext(
+          "Nadie ve el sorteo completo. Cada persona solo ve lo suyo: a quién regala (o su color) y sus propios chats. Los demás participantes solo ven tu nombre visible, nunca tu email. Tu wishlist solo la ve quien te regala."
+        )}
+      </p>
+    </section>
+
+    <section id="privacy-quick-draw">
+      <h2>{gettext("Sorteo rápido, sin cuenta")}</h2>
+      <p>
+        {gettext(
+          "El sorteo rápido no pide cuenta ni email. Guardamos el nombre del sorteo, los nombres que escribe quien lo organiza, el presupuesto, la fecha, el lugar y las notas si los pone, el resultado del sorteo y qué nombres se han descubierto ya."
+        )}
+      </p>
+      <p>
+        {gettext(
+          "Cualquiera con el enlace ve esos datos y la lista de nombres, pero solo quien descubre un nombre ve a quién regala; quien organiza tampoco lo ve. Tu navegador guarda en su almacenamiento local una clave para volver a enseñártelo (y, si organizas, otra para gestionarlo). Nosotros solo guardamos una huella de esas claves, nunca la clave."
+        )}
+      </p>
+      <p>
+        {gettext(
+          "Quien descubre su nombre puede escribir una lista de deseos. La guardamos cifrada y solo la ve quien le regala."
+        )}
+      </p>
+      <p>
+        {gettext(
+          "El sorteo se borra solo 60 días después de la fecha de entrega, o 6 meses después de crearlo si no tiene fecha. Quien organiza puede borrarlo antes desde su enlace."
+        )}
+      </p>
+      <p>
+        {gettext(
+          "Para evitar abusos limitamos cuántos sorteos se crean desde una misma conexión. Para ello guardamos con cada sorteo una huella cifrada de la dirección IP desde la que se creó (no la IP en sí), que se borra junto con el sorteo."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Con quién los compartimos")}</h2>
+      <p>
+        {gettext(
+          "Solo con los proveedores imprescindibles para que la app funcione: el alojamiento de los servidores, el servicio de envío de emails (Amazon SES) y, si eliges entrar con Google, Google para verificar tu identidad. Cada uno trata los datos según su propia política y solo para prestarnos ese servicio."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Cookies")}</h2>
+      <p>
+        {gettext(
+          "Solo usamos cookies técnicas: una para tu sesión y otra, si marcas “Mantener la sesión abierta”, para recordarte en ese dispositivo. No usamos cookies de analítica ni de publicidad."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Cuánto tiempo")}</h2>
+      <p>
+        {gettext(
+          "Guardamos tus datos mientras tengas la cuenta. Si nos pides borrarla, eliminaremos tu cuenta y tus datos personales, salvo lo que la ley nos obligue a conservar."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Tus derechos")}</h2>
+      <p>
+        {gettext(
+          "Puedes pedirnos acceder a tus datos, corregirlos, borrarlos, llevártelos, limitar su uso u oponerte a él escribiendo a"
+        )} <a href="mailto:support@akorda.es">support@akorda.es</a>{gettext(
+          ". Tu nombre visible y tu email también los puedes cambiar tú en"
+        )} <a href="/users/settings">{gettext("Mi cuenta")}</a>{gettext(
+          ". Si crees que no hemos atendido bien tu petición, puedes reclamar ante la Agencia Española de Protección de Datos ("
+        )}<a
+          href="https://www.aepd.es"
+          target="_blank"
+          rel="noopener"
+        >aepd.es</a>).
+      </p>
+    </section>
+  </article>
+</Layouts.app>

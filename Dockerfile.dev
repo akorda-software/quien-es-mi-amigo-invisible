@@ -1,0 +1,59 @@
+# Dockerfile.dev — entorno de desarrollo reproducible (no es imagen de prod).
+#
+# Base alineada con el host del proyecto (Elixir >= 1.17 que exige mix.exs,
+# OTP 29). Trixie + build-essential para compilar deps nativas si aparecen,
+# git para las deps de GitHub (heroicons), inotify-tools para el
+# hot reload de Phoenix y curl para el healthcheck de compose.
+#
+# El código NO se copia en la imagen: se monta por bind mount desde
+# compose.dev.yml. deps/_build/cachés viven en volúmenes nombrados, así que
+# este contenedor nunca toca los deps/_build del host.
+
+FROM hexpm/elixir:1.20.4-erlang-29.0.6-debian-trixie-20260824
+
+RUN apt-get update -y \
+    && apt-get install -y --no-install-recommends \
+      build-essential \
+      ca-certificates \
+      curl \
+      git \
+      inotify-tools \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# MIX_HOME/HEX_HOME apuntan a volúmenes nombrados: hex/rebar y la caché de
+# paquetes sobreviven a recreaciones del contenedor (arranques reproducibles).
+ENV MIX_ENV=dev \
+    MIX_HOME=/mix \
+    HEX_HOME=/hex
+
+# Entry point de arranque reproducible:
+#   1) hex + rebar        (idempotente, cacheado en /mix)
+#   2) deps.get           (usa el mix.lock del bind mount, instala en /app/deps)
+#   3) assets.setup       (binarios tailwind/esbuild, viven en /app/deps)
+#   4) ecto.create/migrate (la db ya está healthy gracias a depends_on)
+#   5) mix phx.server     (watchers esbuild/tailwind + live reload activos)
+COPY <<'EOF' /usr/local/bin/docker-dev-entrypoint
+#!/bin/sh
+set -e
+
+cd /app
+
+mix local.hex --if-missing --force
+mix local.rebar --if-missing --force
+
+mix deps.get
+
+mix assets.setup
+
+mix ecto.create
+mix ecto.migrate
+
+exec mix phx.server
+EOF
+RUN chmod +x /usr/local/bin/docker-dev-entrypoint
+
+EXPOSE 4000
+
+ENTRYPOINT ["/usr/local/bin/docker-dev-entrypoint"]

@@ -1,0 +1,22 @@
+<div class="app-shell">
+  <main class="app-shell__main">
+    <div class="not-found">
+      <span class="logo__tile not-found__tile">
+        <Layouts.logo_mark class="logo__mark not-found__mark" />
+      </span>
+      <p class="not-found__code">404</p>
+      <h1 class="page-header__title">{gettext("Aquí no hay ningún regalo")}</h1>
+      <p class="not-found__copy">
+        {gettext(
+          "La página que buscas no existe o ya no está disponible. Si alguien te ha invitado a un grupo, revisa tus invitaciones."
+        )}
+      </p>
+      <div class="cluster justify-center">
+        <a href="/" class="btn button">{gettext("Volver al inicio")}</a>
+        <a href="/dashboard" class="btn btn-primary button button--primary">{gettext(
+          "Ir a mis grupos"
+        )}</a>
+      </div>
+    </div>
+  </main>
+</div>

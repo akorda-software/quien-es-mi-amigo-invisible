@@ -1,0 +1,104 @@
+<Layouts.app flash={@flash} current_scope={@current_scope}>
+  <article id="legal-terms" class="legal">
+    <header class="legal__head">
+      <h1 class="page-header__title">{gettext("Términos de uso")}</h1>
+      <p class="legal__updated">{gettext("Última actualización: 29 de septiembre de 2026")}</p>
+      <p class="legal__lede">
+        {gettext("Las reglas del juego, en corto. Al crear una cuenta aceptas estos términos.")}
+      </p>
+    </header>
+
+    <section>
+      <h2>{gettext("El servicio")}</h2>
+      <p>
+        {gettext("Quién es mi amigo invisible es un servicio de Akorda (")}<a
+          href="https://akorda.es"
+          target="_blank"
+          rel="noopener"
+        >akorda.es</a>{gettext(
+          ") para organizar sorteos de Amigo Invisible: crear grupos, invitar por email, sortear y hablar por chat anónimo con quien te toca y con quien te regala."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Tu cuenta")}</h2>
+      <ul>
+        <li>
+          {gettext(
+            "Da datos reales y mantén tu contraseña a salvo: lo que pase con tu cuenta es cosa tuya."
+          )}
+        </li>
+        <li>{gettext("Una cuenta por persona y por email.")}</li>
+        <li>
+          {gettext("Puedes dejar de usar el servicio cuando quieras y pedirnos borrar tu cuenta.")}
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>{gettext("Juega limpio")}</h2>
+      <ul>
+        <li>{gettext("Invita solo a personas que esperan tu invitación. Nada de spam.")}</li>
+        <li>
+          {gettext(
+            "En los chats, respeto: nada de contenido ilegal, acoso, amenazas ni datos de otras personas sin su permiso."
+          )}
+        </li>
+        <li>
+          {gettext(
+            "No intentes averiguar asignaciones ajenas ni saltarte la seguridad del servicio."
+          )}
+        </li>
+      </ul>
+      <p>
+        {gettext("Si alguien incumple estas reglas podemos suspender o cerrar su cuenta.")}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("El sorteo")}</h2>
+      <p>
+        {gettext(
+          "El sorteo es aleatorio, respeta los bloqueos que configure quien organiza y no se puede deshacer ni repetir. Si alguien abandona el grupo después, la cadena se repara sin volver a sortear. La modalidad elegida al crear el grupo no se puede cambiar."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Tu contenido")}</h2>
+      <p>
+        {gettext(
+          "Lo que escribes (mensajes, wishlists, nombres de grupo) es tuyo. Nos das permiso para guardarlo y mostrarlo a quien corresponda dentro del juego, y solo para eso."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Garantías y responsabilidad")}</h2>
+      <p>
+        {gettext(
+          "Hacemos lo posible para que todo funcione bien y el secreto se mantenga, pero el servicio se ofrece tal cual, sin garantía de disponibilidad continua. No respondemos de los regalos, de los acuerdos entre participantes ni del contenido que publiquen otros usuarios, salvo en lo que la ley no permita excluir."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Cambios")}</h2>
+      <p>
+        {gettext(
+          "Podemos actualizar estos términos. Si el cambio es importante, te avisaremos. La fecha de arriba indica la última versión."
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2>{gettext("Ley y contacto")}</h2>
+      <p>
+        {gettext("Estos términos se rigen por la ley española. Para cualquier duda:")} <a href="mailto:support@akorda.es">support@akorda.es</a>{gettext(
+          ". Cómo tratamos tus datos lo explicamos en"
+        )} <a href="/privacidad">{gettext("Privacidad")}</a>.
+      </p>
+    </section>
+  </article>
+</Layouts.app>

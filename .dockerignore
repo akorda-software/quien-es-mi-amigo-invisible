@@ -1,0 +1,49 @@
+# Contexto de build compartido por Dockerfile.dev y Dockerfile (prod).
+#
+# El Dockerfile de prod hace COPY selectivos (mix.exs, config, lib, priv,
+# assets), así que esto solo acelera la subida del contexto y evita colar
+# artefactos/secretos del host en la imagen.
+
+.git
+.gitignore
+.elixir_ls
+.mix
+
+# Artefactos del HOST: el contenedor de dev usa volúmenes propios y el de
+# prod compila desde cero en su stage de build.
+_build
+deps
+cover
+tmp
+
+node_modules
+**/node_modules
+
+# Static generado en el host: prod lo regenera con `mix assets.deploy`
+# (esbuild + tailwind + phx.digest) dentro de la imagen.
+priv/static/assets
+priv/static/cache_manifest.json
+priv/static/**/*.gz
+priv/static/**/*-????????????????????????????????.*
+
+# Test no entra en la imagen de prod
+test
+
+# Secretos: jamás dentro de la imagen/contexto. .env.example es una
+# plantilla documentada, sin valores reales.
+.env
+.env.*
+!.env.example
+
+# Docker/compose propios (no aportan al build)
+Dockerfile*
+.dockerignore
+compose.dev.yml
+docker-compose*.yml
+
+# Docs, metadatos del repo y scratch de herramientas
+docs
+*.md
+.impeccable
+.vscode
+.DS_Store
